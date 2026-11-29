@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28",
-  "updatedAtTime": "2026-11-28T21:13:26.317015+00:00",
+  "updatedAt": "2026-11-29",
+  "updatedAtTime": "2026-11-29T12:17:36.784146+00:00",
   "source": "InvestorGain (via Parse.bot API) — auto-updated",
   "ipos": [
     {
@@ -428,8 +428,8 @@
       "lotSize": 1600,
       "registrar": "",
       "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-11-28T12:04:15.768994+00:00",
+      "registrarTries": 2,
+      "registrarLastTry": "2026-11-29T12:16:50.566113+00:00",
       "gmpPercent": 5.56,
       "gmpPrice": "5",
       "gmpHistory": [
@@ -816,8 +816,8 @@
     {
       "name": "Integris Medtech IPO",
       "company": "Integris Medtech",
-      "openDate": "",
-      "closeDate": "",
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
       "allotmentDate": "",
       "allotmentDateTentative": "",
       "listingDate": "",
