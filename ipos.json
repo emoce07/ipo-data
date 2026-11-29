@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-11-29",
-  "updatedAtTime": "2026-11-29T17:04:48.516607+00:00",
+  "updatedAtTime": "2026-11-29T21:27:03.921064+00:00",
   "source": "InvestorGain (via Parse.bot API) — auto-updated",
   "ipos": [
     {
@@ -12,7 +12,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-11-29",
+      "datesScrapedOn": "2026-11-30",
       "priceBand": "₹65",
       "maxPrice": 65,
       "lotSize": 225,
@@ -67,6 +67,11 @@
           "date": "2026-11-29",
           "gmpPercent": 29.23,
           "gmpPrice": "19"
+        },
+        {
+          "date": "2026-11-30",
+          "gmpPercent": 29.23,
+          "gmpPrice": "19"
         }
       ],
       "dataComplete": true,
@@ -82,7 +87,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-11-29",
+      "datesScrapedOn": "2026-11-30",
       "priceBand": "₹172",
       "maxPrice": 172,
       "lotSize": 87,
@@ -127,6 +132,11 @@
           "date": "2026-11-29",
           "gmpPercent": 17.44,
           "gmpPrice": "30"
+        },
+        {
+          "date": "2026-11-30",
+          "gmpPercent": 17.44,
+          "gmpPrice": "30"
         }
       ],
       "dataComplete": true,
@@ -142,7 +152,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-11-29",
+      "datesScrapedOn": "2026-11-30",
       "priceBand": "₹180",
       "maxPrice": 180,
       "lotSize": 800,
@@ -187,6 +197,11 @@
           "date": "2026-11-29",
           "gmpPercent": 13.33,
           "gmpPrice": "24"
+        },
+        {
+          "date": "2026-11-30",
+          "gmpPercent": 13.33,
+          "gmpPrice": "24"
         }
       ],
       "dataComplete": true,
@@ -202,7 +217,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-11-29",
+      "datesScrapedOn": "2026-11-30",
       "priceBand": "₹245",
       "maxPrice": 245,
       "lotSize": 600,
@@ -297,6 +312,11 @@
           "date": "2026-11-29",
           "gmpPercent": 9.39,
           "gmpPrice": "23"
+        },
+        {
+          "date": "2026-11-30",
+          "gmpPercent": 9.39,
+          "gmpPrice": "23"
         }
       ],
       "dataComplete": true,
@@ -312,7 +332,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-11-29",
+      "datesScrapedOn": "2026-11-30",
       "priceBand": "₹272",
       "maxPrice": 272,
       "lotSize": 55,
@@ -407,6 +427,11 @@
           "date": "2026-11-29",
           "gmpPercent": 6.25,
           "gmpPrice": "17"
+        },
+        {
+          "date": "2026-11-30",
+          "gmpPercent": 6.25,
+          "gmpPrice": "17"
         }
       ],
       "dataComplete": true,
@@ -422,7 +447,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-11-29",
+      "datesScrapedOn": "2026-11-30",
       "priceBand": "₹90",
       "maxPrice": 90,
       "lotSize": 1600,
@@ -447,6 +472,11 @@
           "date": "2026-11-29",
           "gmpPercent": 3.33,
           "gmpPrice": "3"
+        },
+        {
+          "date": "2026-11-30",
+          "gmpPercent": 3.33,
+          "gmpPrice": "3"
         }
       ],
       "dataComplete": true,
@@ -462,7 +492,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-11-29",
+      "datesScrapedOn": "2026-11-30",
       "priceBand": "₹191",
       "maxPrice": 191,
       "lotSize": 78,
@@ -527,6 +557,11 @@
           "date": "2026-11-29",
           "gmpPercent": 1.83,
           "gmpPrice": "3.5"
+        },
+        {
+          "date": "2026-11-30",
+          "gmpPercent": 1.83,
+          "gmpPrice": "3.5"
         }
       ],
       "dataComplete": true,
@@ -542,7 +577,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-11-29",
+      "datesScrapedOn": "2026-11-30",
       "priceBand": "₹111",
       "maxPrice": 111,
       "lotSize": 135,
@@ -567,6 +602,11 @@
           "date": "2026-11-29",
           "gmpPercent": 1.35,
           "gmpPrice": "1.5"
+        },
+        {
+          "date": "2026-11-30",
+          "gmpPercent": 1.35,
+          "gmpPrice": "1.5"
         }
       ],
       "dataComplete": true,
@@ -582,7 +622,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-11-29",
+      "datesScrapedOn": "2026-11-30",
       "priceBand": "₹99",
       "maxPrice": 99,
       "lotSize": 1200,
@@ -622,6 +662,11 @@
           "date": "2026-11-29",
           "gmpPercent": 1.01,
           "gmpPrice": "1"
+        },
+        {
+          "date": "2026-11-30",
+          "gmpPercent": 1.01,
+          "gmpPrice": "1"
         }
       ],
       "dataComplete": true,
@@ -637,7 +682,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-11-29",
+      "datesScrapedOn": "2026-11-30",
       "priceBand": "₹142",
       "maxPrice": 142,
       "lotSize": 1000,
@@ -702,6 +747,11 @@
           "date": "2026-11-29",
           "gmpPercent": 0.7,
           "gmpPrice": "1"
+        },
+        {
+          "date": "2026-11-30",
+          "gmpPercent": 0.7,
+          "gmpPrice": "1"
         }
       ],
       "dataComplete": true,
@@ -717,7 +767,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-11-29",
+      "datesScrapedOn": "2026-11-30",
       "priceBand": "₹136",
       "maxPrice": 136,
       "lotSize": 110,
@@ -807,6 +857,11 @@
           "date": "2026-11-29",
           "gmpPercent": 0.51,
           "gmpPrice": "0.7"
+        },
+        {
+          "date": "2026-11-30",
+          "gmpPercent": 0.51,
+          "gmpPrice": "0.7"
         }
       ],
       "dataComplete": true,
@@ -875,6 +930,11 @@
         },
         {
           "date": "2026-11-29",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-11-30",
           "gmpPercent": 0.0,
           "gmpPrice": null
         }
