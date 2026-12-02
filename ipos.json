@@ -1,48 +1,8 @@
 {
   "updatedAt": "2026-12-02",
-  "updatedAtTime": "2026-12-02T05:59:51.133260+00:00",
+  "updatedAtTime": "2026-12-02T11:56:38.020966+00:00",
   "source": "InvestorGain (via Parse.bot API) — auto-updated",
   "ipos": [
-    {
-      "name": "Encube Ethicals IPO",
-      "company": "Encube Ethicals",
-      "openDate": "2026-12-03",
-      "closeDate": "2026-12-07",
-      "allotmentDate": "",
-      "allotmentDateTentative": "",
-      "listingDate": "",
-      "listingDateTentative": "",
-      "datesScrapedOn": "2026-12-02",
-      "priceBand": "₹657",
-      "maxPrice": 657,
-      "lotSize": 22,
-      "registrar": "Link Intime",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-11-30T14:06:08.258870+00:00",
-      "gmpPercent": 28.46,
-      "gmpPrice": "187",
-      "gmpHistory": [
-        {
-          "date": "2026-11-30",
-          "gmpPercent": 24.66,
-          "gmpPrice": "162"
-        },
-        {
-          "date": "2026-12-01",
-          "gmpPercent": 25.27,
-          "gmpPrice": "166"
-        },
-        {
-          "date": "2026-12-02",
-          "gmpPercent": 28.46,
-          "gmpPrice": "187"
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹2830.79 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
     {
       "name": "Monomark Engineering IPO",
       "company": "Monomark Engineering",
@@ -60,8 +20,8 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-11-25T13:16:33.150059+00:00",
-      "gmpPercent": 23.08,
-      "gmpPrice": "15",
+      "gmpPercent": 27.69,
+      "gmpPrice": "18",
       "gmpHistory": [
         {
           "date": "2026-11-21",
@@ -120,12 +80,52 @@
         },
         {
           "date": "2026-12-02",
-          "gmpPercent": 23.08,
-          "gmpPrice": "15"
+          "gmpPercent": 27.69,
+          "gmpPrice": "18"
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹175.50 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
+      "name": "Encube Ethicals IPO",
+      "company": "Encube Ethicals",
+      "openDate": "2026-12-03",
+      "closeDate": "2026-12-07",
+      "allotmentDate": "",
+      "allotmentDateTentative": "",
+      "listingDate": "",
+      "listingDateTentative": "",
+      "datesScrapedOn": "2026-12-02",
+      "priceBand": "₹657",
+      "maxPrice": 657,
+      "lotSize": 22,
+      "registrar": "Link Intime",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-11-30T14:06:08.258870+00:00",
+      "gmpPercent": 25.88,
+      "gmpPrice": "170",
+      "gmpHistory": [
+        {
+          "date": "2026-11-30",
+          "gmpPercent": 24.66,
+          "gmpPrice": "162"
+        },
+        {
+          "date": "2026-12-01",
+          "gmpPercent": 25.27,
+          "gmpPrice": "166"
+        },
+        {
+          "date": "2026-12-02",
+          "gmpPercent": 25.88,
+          "gmpPrice": "170"
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹2830.79 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -145,8 +145,8 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-11-23T13:21:29.321355+00:00",
-      "gmpPercent": 20.06,
-      "gmpPrice": "34.5",
+      "gmpPercent": 20.35,
+      "gmpPrice": "35",
       "gmpHistory": [
         {
           "date": "2026-11-23",
@@ -195,8 +195,8 @@
         },
         {
           "date": "2026-12-02",
-          "gmpPercent": 20.06,
-          "gmpPrice": "34.5"
+          "gmpPercent": 20.35,
+          "gmpPrice": "35"
         }
       ],
       "dataComplete": true,
@@ -220,8 +220,8 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-11-23T13:21:36.329232+00:00",
-      "gmpPercent": 14.44,
-      "gmpPrice": "26",
+      "gmpPercent": 11.67,
+      "gmpPrice": "21",
       "gmpHistory": [
         {
           "date": "2026-11-23",
@@ -270,8 +270,8 @@
         },
         {
           "date": "2026-12-02",
-          "gmpPercent": 14.44,
-          "gmpPrice": "26"
+          "gmpPercent": 11.67,
+          "gmpPrice": "21"
         }
       ],
       "dataComplete": true,
@@ -529,6 +529,41 @@
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
+      "name": "Shreyas Fabtech IPO",
+      "company": "Shreyas Fabtech",
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "allotmentDate": "",
+      "allotmentDateTentative": "",
+      "listingDate": "",
+      "listingDateTentative": "",
+      "datesScrapedOn": "2026-12-02",
+      "priceBand": "₹70",
+      "maxPrice": 70,
+      "lotSize": 2000,
+      "registrar": "Link Intime",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-01T04:03:51.832691+00:00",
+      "gmpPercent": 4.29,
+      "gmpPrice": "3",
+      "gmpHistory": [
+        {
+          "date": "2026-12-01",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-02",
+          "gmpPercent": 4.29,
+          "gmpPrice": "3"
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹40.40 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
       "name": "Tmc Transformers (India) IPO",
       "company": "Tmc Transformers (India)",
       "openDate": "2026-12-04",
@@ -545,8 +580,8 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-01T04:03:09.101216+00:00",
-      "gmpPercent": 4.75,
-      "gmpPrice": "30.5",
+      "gmpPercent": 4.24,
+      "gmpPrice": "27.25",
       "gmpHistory": [
         {
           "date": "2026-12-01",
@@ -555,97 +590,12 @@
         },
         {
           "date": "2026-12-02",
-          "gmpPercent": 4.75,
-          "gmpPrice": "30.5"
+          "gmpPercent": 4.24,
+          "gmpPrice": "27.25"
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹550.00 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
-      "name": "Integris Medtech IPO",
-      "company": "Integris Medtech",
-      "openDate": "2026-12-04",
-      "closeDate": "2026-12-08",
-      "allotmentDate": "",
-      "allotmentDateTentative": "",
-      "listingDate": "",
-      "listingDateTentative": "",
-      "datesScrapedOn": "2026-12-02",
-      "priceBand": "₹473",
-      "maxPrice": 473,
-      "lotSize": 31,
-      "registrar": "KFin Technologies",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-11-30T14:06:24.619763+00:00",
-      "gmpPercent": 4.23,
-      "gmpPrice": "20",
-      "gmpHistory": [
-        {
-          "date": "2026-11-21",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-11-22",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-11-23",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-11-24",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-11-25",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-11-26",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-11-27",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-11-28",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-11-29",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-11-30",
-          "gmpPercent": 11.21,
-          "gmpPrice": "53"
-        },
-        {
-          "date": "2026-12-01",
-          "gmpPercent": 9.51,
-          "gmpPrice": "45"
-        },
-        {
-          "date": "2026-12-02",
-          "gmpPercent": 4.23,
-          "gmpPrice": "20"
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹1112.60 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -704,58 +654,88 @@
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
-      "name": "Swara Baby Products IPO",
-      "company": "Swara Baby Products",
-      "openDate": "2026-12-02",
-      "closeDate": "2026-12-04",
+      "name": "Integris Medtech IPO",
+      "company": "Integris Medtech",
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
       "allotmentDate": "",
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
       "datesScrapedOn": "2026-12-02",
-      "priceBand": "₹111",
-      "maxPrice": 111,
-      "lotSize": 135,
-      "registrar": "Link Intime",
+      "priceBand": "₹473",
+      "maxPrice": 473,
+      "lotSize": 31,
+      "registrar": "KFin Technologies",
       "registrarUrl": "",
       "registrarTries": 1,
-      "registrarLastTry": "2026-11-27T12:53:00.611145+00:00",
-      "gmpPercent": 1.8,
-      "gmpPrice": "2",
+      "registrarLastTry": "2026-11-30T14:06:24.619763+00:00",
+      "gmpPercent": 3.17,
+      "gmpPrice": "15",
       "gmpHistory": [
         {
+          "date": "2026-11-21",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-11-22",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-11-23",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-11-24",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-11-25",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-11-26",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
           "date": "2026-11-27",
-          "gmpPercent": 2.7,
-          "gmpPrice": "3"
+          "gmpPercent": 0.0,
+          "gmpPrice": null
         },
         {
           "date": "2026-11-28",
-          "gmpPercent": 1.35,
-          "gmpPrice": "1.5"
+          "gmpPercent": 0.0,
+          "gmpPrice": null
         },
         {
           "date": "2026-11-29",
-          "gmpPercent": 1.35,
-          "gmpPrice": "1.5"
+          "gmpPercent": 0.0,
+          "gmpPrice": null
         },
         {
           "date": "2026-11-30",
-          "gmpPercent": 1.35,
-          "gmpPrice": "1.5"
+          "gmpPercent": 11.21,
+          "gmpPrice": "53"
         },
         {
           "date": "2026-12-01",
-          "gmpPercent": 1.8,
-          "gmpPrice": "2"
+          "gmpPercent": 9.51,
+          "gmpPrice": "45"
         },
         {
           "date": "2026-12-02",
-          "gmpPercent": 1.8,
-          "gmpPrice": "2"
+          "gmpPercent": 3.17,
+          "gmpPrice": "15"
         }
       ],
       "dataComplete": true,
-      "ipoSize": "₹799.88 Cr",
+      "ipoSize": "₹1112.60 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -1069,8 +1049,63 @@
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
-      "name": "Shreyas Fabtech IPO",
-      "company": "Shreyas Fabtech",
+      "name": "Swara Baby Products IPO",
+      "company": "Swara Baby Products",
+      "openDate": "2026-12-02",
+      "closeDate": "2026-12-04",
+      "allotmentDate": "",
+      "allotmentDateTentative": "",
+      "listingDate": "",
+      "listingDateTentative": "",
+      "datesScrapedOn": "2026-12-02",
+      "priceBand": "₹111",
+      "maxPrice": 111,
+      "lotSize": 135,
+      "registrar": "Link Intime",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-11-27T12:53:00.611145+00:00",
+      "gmpPercent": 0.45,
+      "gmpPrice": "0.5",
+      "gmpHistory": [
+        {
+          "date": "2026-11-27",
+          "gmpPercent": 2.7,
+          "gmpPrice": "3"
+        },
+        {
+          "date": "2026-11-28",
+          "gmpPercent": 1.35,
+          "gmpPrice": "1.5"
+        },
+        {
+          "date": "2026-11-29",
+          "gmpPercent": 1.35,
+          "gmpPrice": "1.5"
+        },
+        {
+          "date": "2026-11-30",
+          "gmpPercent": 1.35,
+          "gmpPrice": "1.5"
+        },
+        {
+          "date": "2026-12-01",
+          "gmpPercent": 1.8,
+          "gmpPrice": "2"
+        },
+        {
+          "date": "2026-12-02",
+          "gmpPercent": 0.45,
+          "gmpPrice": "0.5"
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹799.88 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
+      "name": "Cloud Interiors IPO",
+      "company": "Cloud Interiors",
       "openDate": "2026-12-07",
       "closeDate": "2026-12-09",
       "allotmentDate": "",
@@ -1078,21 +1113,16 @@
       "listingDate": "",
       "listingDateTentative": "",
       "datesScrapedOn": "2026-12-02",
-      "priceBand": "₹70",
-      "maxPrice": 70,
+      "priceBand": "₹66",
+      "maxPrice": 66,
       "lotSize": 2000,
-      "registrar": "Link Intime",
+      "registrar": "Bigshare Services",
       "registrarUrl": "",
       "registrarTries": 1,
-      "registrarLastTry": "2026-12-01T04:03:51.832691+00:00",
+      "registrarLastTry": "2026-12-02T05:59:33.109815+00:00",
       "gmpPercent": 0.0,
       "gmpPrice": null,
       "gmpHistory": [
-        {
-          "date": "2026-12-01",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
         {
           "date": "2026-12-02",
           "gmpPercent": 0.0,
@@ -1100,7 +1130,7 @@
         }
       ],
       "dataComplete": true,
-      "ipoSize": "₹40.40 Cr",
+      "ipoSize": "₹43.03 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -1161,36 +1191,6 @@
       ],
       "dataComplete": true,
       "ipoSize": "₹281.20 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
-      "name": "Cloud Interiors IPO",
-      "company": "Cloud Interiors",
-      "openDate": "2026-12-07",
-      "closeDate": "2026-12-09",
-      "allotmentDate": "",
-      "allotmentDateTentative": "",
-      "listingDate": "",
-      "listingDateTentative": "",
-      "datesScrapedOn": "2026-12-02",
-      "priceBand": "₹66",
-      "maxPrice": 66,
-      "lotSize": 2000,
-      "registrar": "Bigshare Services",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-02T05:59:33.109815+00:00",
-      "gmpPercent": 0.0,
-      "gmpPrice": null,
-      "gmpHistory": [
-        {
-          "date": "2026-12-02",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹43.03 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -1326,6 +1326,30 @@
       ],
       "dataComplete": true,
       "ipoSize": "₹35.64 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
+      "name": "Mehta Hitech IPO",
+      "company": "Mehta Hitech",
+      "openDate": "2026-12-08",
+      "closeDate": "2026-12-10",
+      "allotmentDate": "",
+      "allotmentDateTentative": "",
+      "listingDate": "",
+      "listingDateTentative": "",
+      "datesScrapedOn": "",
+      "priceBand": "",
+      "maxPrice": 0,
+      "lotSize": 0,
+      "registrar": "",
+      "registrarUrl": "",
+      "registrarTries": 0,
+      "registrarLastTry": "",
+      "gmpPercent": null,
+      "gmpPrice": null,
+      "gmpHistory": [],
+      "dataComplete": false,
+      "ipoSize": "-",
       "notes": "Auto-synced from InvestorGain via Parse API."
     }
   ]
