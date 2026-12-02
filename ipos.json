@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01",
-  "updatedAtTime": "2026-12-01T21:43:17.733806+00:00",
+  "updatedAt": "2026-12-02",
+  "updatedAtTime": "2026-12-02T05:59:51.133260+00:00",
   "source": "InvestorGain (via Parse.bot API) — auto-updated",
   "ipos": [
     {
@@ -20,8 +20,8 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-11-30T14:06:08.258870+00:00",
-      "gmpPercent": 27.4,
-      "gmpPrice": "180",
+      "gmpPercent": 28.46,
+      "gmpPrice": "187",
       "gmpHistory": [
         {
           "date": "2026-11-30",
@@ -35,8 +35,8 @@
         },
         {
           "date": "2026-12-02",
-          "gmpPercent": 27.4,
-          "gmpPrice": "180"
+          "gmpPercent": 28.46,
+          "gmpPrice": "187"
         }
       ],
       "dataComplete": true,
@@ -145,8 +145,8 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-11-23T13:21:29.321355+00:00",
-      "gmpPercent": 19.77,
-      "gmpPrice": "34",
+      "gmpPercent": 20.06,
+      "gmpPrice": "34.5",
       "gmpHistory": [
         {
           "date": "2026-11-23",
@@ -195,8 +195,8 @@
         },
         {
           "date": "2026-12-02",
-          "gmpPercent": 19.77,
-          "gmpPrice": "34"
+          "gmpPercent": 20.06,
+          "gmpPrice": "34.5"
         }
       ],
       "dataComplete": true,
@@ -529,6 +529,41 @@
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
+      "name": "Tmc Transformers (India) IPO",
+      "company": "Tmc Transformers (India)",
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
+      "allotmentDate": "",
+      "allotmentDateTentative": "",
+      "listingDate": "",
+      "listingDateTentative": "",
+      "datesScrapedOn": "2026-12-02",
+      "priceBand": "₹642",
+      "maxPrice": 642,
+      "lotSize": 23,
+      "registrar": "Link Intime",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-01T04:03:09.101216+00:00",
+      "gmpPercent": 4.75,
+      "gmpPrice": "30.5",
+      "gmpHistory": [
+        {
+          "date": "2026-12-01",
+          "gmpPercent": 12.46,
+          "gmpPrice": "80"
+        },
+        {
+          "date": "2026-12-02",
+          "gmpPercent": 4.75,
+          "gmpPrice": "30.5"
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹550.00 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
       "name": "Integris Medtech IPO",
       "company": "Integris Medtech",
       "openDate": "2026-12-04",
@@ -545,8 +580,8 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-11-30T14:06:24.619763+00:00",
-      "gmpPercent": 4.65,
-      "gmpPrice": "22",
+      "gmpPercent": 4.23,
+      "gmpPrice": "20",
       "gmpHistory": [
         {
           "date": "2026-11-21",
@@ -605,47 +640,12 @@
         },
         {
           "date": "2026-12-02",
-          "gmpPercent": 4.65,
-          "gmpPrice": "22"
+          "gmpPercent": 4.23,
+          "gmpPrice": "20"
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹1112.60 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
-      "name": "Tmc Transformers (India) IPO",
-      "company": "Tmc Transformers (India)",
-      "openDate": "2026-12-04",
-      "closeDate": "2026-12-08",
-      "allotmentDate": "",
-      "allotmentDateTentative": "",
-      "listingDate": "",
-      "listingDateTentative": "",
-      "datesScrapedOn": "2026-12-02",
-      "priceBand": "₹642",
-      "maxPrice": 642,
-      "lotSize": 23,
-      "registrar": "Link Intime",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-01T04:03:09.101216+00:00",
-      "gmpPercent": 3.89,
-      "gmpPrice": "25",
-      "gmpHistory": [
-        {
-          "date": "2026-12-01",
-          "gmpPercent": 12.46,
-          "gmpPrice": "80"
-        },
-        {
-          "date": "2026-12-02",
-          "gmpPercent": 3.89,
-          "gmpPrice": "25"
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹550.00 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -720,8 +720,8 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-11-27T12:53:00.611145+00:00",
-      "gmpPercent": 0.9,
-      "gmpPrice": "1",
+      "gmpPercent": 1.8,
+      "gmpPrice": "2",
       "gmpHistory": [
         {
           "date": "2026-11-27",
@@ -750,8 +750,8 @@
         },
         {
           "date": "2026-12-02",
-          "gmpPercent": 0.9,
-          "gmpPrice": "1"
+          "gmpPercent": 1.8,
+          "gmpPrice": "2"
         }
       ],
       "dataComplete": true,
@@ -870,8 +870,8 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-11-23T13:21:56.511210+00:00",
-      "gmpPercent": 0.65,
-      "gmpPrice": "1.25",
+      "gmpPercent": 0.52,
+      "gmpPrice": "1",
       "gmpHistory": [
         {
           "date": "2026-11-19",
@@ -940,8 +940,8 @@
         },
         {
           "date": "2026-12-02",
-          "gmpPercent": 0.65,
-          "gmpPrice": "1.25"
+          "gmpPercent": 0.52,
+          "gmpPrice": "1"
         }
       ],
       "dataComplete": true,
@@ -1104,6 +1104,96 @@
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
+      "name": "Yogiraj Powertech IPO",
+      "company": "Yogiraj Powertech",
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "allotmentDate": "",
+      "allotmentDateTentative": "",
+      "listingDate": "",
+      "listingDateTentative": "",
+      "datesScrapedOn": "2026-12-02",
+      "priceBand": "₹81",
+      "maxPrice": 81,
+      "lotSize": 1600,
+      "registrar": "Link Intime",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-02T05:59:23.168410+00:00",
+      "gmpPercent": 0.0,
+      "gmpPrice": null,
+      "gmpHistory": [
+        {
+          "date": "2026-12-02",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹52.73 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
+      "name": "Gujarat Victory Forging IPO",
+      "company": "Gujarat Victory Forging",
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "allotmentDate": "",
+      "allotmentDateTentative": "",
+      "listingDate": "",
+      "listingDateTentative": "",
+      "datesScrapedOn": "2026-12-02",
+      "priceBand": "₹152",
+      "maxPrice": 152,
+      "lotSize": 98,
+      "registrar": "KFin Technologies",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-02T05:59:28.210068+00:00",
+      "gmpPercent": 0.0,
+      "gmpPrice": null,
+      "gmpHistory": [
+        {
+          "date": "2026-12-02",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹281.20 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
+      "name": "Cloud Interiors IPO",
+      "company": "Cloud Interiors",
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "allotmentDate": "",
+      "allotmentDateTentative": "",
+      "listingDate": "",
+      "listingDateTentative": "",
+      "datesScrapedOn": "2026-12-02",
+      "priceBand": "₹66",
+      "maxPrice": 66,
+      "lotSize": 2000,
+      "registrar": "Bigshare Services",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-02T05:59:33.109815+00:00",
+      "gmpPercent": 0.0,
+      "gmpPrice": null,
+      "gmpHistory": [
+        {
+          "date": "2026-12-02",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹43.03 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
       "name": "Shree Balajee Tapes & Packaging IPO",
       "company": "Shree Balajee Tapes & Packaging",
       "openDate": "2026-12-04",
@@ -1236,30 +1326,6 @@
       ],
       "dataComplete": true,
       "ipoSize": "₹35.64 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
-      "name": "Gujarat Victory Forging IPO",
-      "company": "Gujarat Victory Forging",
-      "openDate": "2026-12-07",
-      "closeDate": "2026-12-09",
-      "allotmentDate": "",
-      "allotmentDateTentative": "",
-      "listingDate": "",
-      "listingDateTentative": "",
-      "datesScrapedOn": "",
-      "priceBand": "",
-      "maxPrice": 0,
-      "lotSize": 0,
-      "registrar": "",
-      "registrarUrl": "",
-      "registrarTries": 0,
-      "registrarLastTry": "",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpHistory": [],
-      "dataComplete": false,
-      "ipoSize": "-",
       "notes": "Auto-synced from InvestorGain via Parse API."
     }
   ]
