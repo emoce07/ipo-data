@@ -146,56 +146,196 @@ jobs:
               s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
               return s + "-ipo"
 
-          def parse_month_date(text):
-              for fmt, pat in [("%B %d %Y", r"([A-Za-z]+)\s+(\d{1,2}),?\s+(\d{4})"),
-                                ("%d %B %Y", r"(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})")]:
-                  m = re.search(pat, text)
-                  if m:
-                      try:
-                          return datetime.strptime(" ".join(m.groups()), fmt).strftime("%Y-%m-%d")
-                      except ValueError:
-                          continue
+          import html as _html
+          from collections import Counter
+
+          _MONTHS = {m: i for i, m in enumerate(["jan","feb","mar","apr","may","jun","jul","aug","sep","oct","nov","dec"], 1)}
+          _MONTH_WORDS = set(_MONTHS) | {"january","february","march","april","june","july","august","september","sept","october","november","december"}
+          _DATE_RES = [
+              re.compile(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})\.?,?\s+(?:'(\d{2})|(\d{4}))\b"),      # 03 Nov 2026 / 3rd November 2026
+              re.compile(r"\b([A-Za-z]{3,9})\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(?:'(\d{2})|(\d{4}))\b"),      # November 3, 2026
+          ]
+
+          def _mk_date(day, mon, yr2, yr4):
+              mon = (mon or "").lower().rstrip(".")
+              if mon not in _MONTH_WORDS:
+                  return None
+              y = int(yr4) if yr4 else (2000 + int(yr2) if yr2 else None)
+              if not y:
+                  return None
+              try:
+                  return date(y, _MONTHS[mon[:3]], int(day)).isoformat()
+              except ValueError:
+                  return None
+
+          def _mk_date_from_match(rx, m):
+              g = m.groups()
+              return _mk_date(g[0], g[1], g[2], g[3]) if rx is _DATE_RES[0] else _mk_date(g[1], g[0], g[2], g[3])
+
+          def dates_in(text):
+              out = []
+              for i, rx in enumerate(_DATE_RES):
+                  for m in rx.finditer(text):
+                      g = m.groups()
+                      iso = _mk_date(g[0], g[1], g[2], g[3]) if i == 0 else _mk_date(g[1], g[0], g[2], g[3])
+                      if iso and iso not in out:
+                          out.append(iso)
+              return out
+
+          def parse_feed_date(txt):
+              t = str(txt or "").strip()
+              d = dates_in(t)
+              if d:
+                  return d[0]
+              for fmt in ("%Y-%m-%d", "%d-%m-%Y", "%d/%m/%Y", "%Y/%m/%d"):
+                  try:
+                      return datetime.strptime(t, fmt).date().isoformat()
+                  except ValueError:
+                      pass
               return None
 
-          def lookup_tentative_dates(ipo_name):
-              """Scrapes ipowatch.in's own per-IPO page for its published
-              (but not yet legally final) allotment and listing dates. No
-              search API involved - this is a direct page fetch, so it costs
-              no Tavily credits. ipowatch.in has no documented CAPTCHA or
-              bot-block (unlike Chittorgarh/BSE, which this project already
-              found do block plain requests) but that hasn't been confirmed
-              from this environment, so any failure here - blocked, page
-              missing, dates not published yet - is silent and non-fatal:
-              the fields are simply left blank, same as before this existed.
-              Writes only allotmentDateTentative/listingDateTentative,
-              NEVER the confirmed allotmentDate/listingDate fields - those
-              stay fully manual, entered by the user once truly final."""
-              url = f"https://ipowatch.in/{ipowatch_slug(ipo_name)}/"
-              try:
-                  req = urllib.request.Request(url, headers={
-                      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-                  })
-                  with urllib.request.urlopen(req, timeout=15) as resp:
-                      html = resp.read().decode("utf-8", errors="ignore")
-              except Exception as e:
-                  print(f"  (dates: {ipo_name} - ipowatch.in unreachable or blocked: {e})")
-                  return None, None
+          def html_to_lines(page):
+              page = re.sub(r"(?is)<(script|style|noscript|svg)\b.*?</\1>", " ", page)
+              page = re.sub(r"(?s)<[^>]+>", "\n", page)
+              page = _html.unescape(page)
+              lines = [re.sub(r"\s+", " ", l).strip() for l in page.split("\n")]
+              return [l for l in lines if l]
 
-              allot = listing = None
-              m = re.search(r"Basis of Allotment:?\s*·?\s*([A-Za-z]+\s+\d{1,2},?\s+\d{4})", html)
-              if m: allot = parse_month_date(m.group(1))
-              m = re.search(r"IPO Listing Date:?\s*·?\s*([A-Za-z]+\s+\d{1,2},?\s+\d{4})", html)
-              if m: listing = parse_month_date(m.group(1))
-              if not allot:
-                  m = re.search(r"[Aa]llotment date is\s+([A-Za-z]+\s+\d{1,2},?\s+\d{4})", html)
-                  if m: allot = parse_month_date(m.group(1))
-              if not listing:
-                  m = re.search(r"[Ll]isting date is\s+([A-Za-z]+\s+\d{1,2},?\s+\d{4})", html)
-                  if m: listing = parse_month_date(m.group(1))
-              if allot or listing:
-                  print(f"  (dates: {ipo_name} -> allotment={allot}, listing={listing})")
-              time.sleep(1.0)  # light pacing - a courtesy to ipowatch.in's server, not a documented limit
+          _STATUS_RE = re.compile(r"\b(done|completed|upcoming|live|pending|tba|tentative|scheduled)\b")
+          _ALLOT_LABELS = {"basis of allotment", "allotment", "allotment date", "basis of allotment date", "allotment finalization", "allotment finalisation"}
+          _LIST_LABELS = {"listing", "ipo listing date", "listing date", "ipo listing", "listing on"}
+
+          def _label_key(line):
+              starts = [m.start() for rx in _DATE_RES for m in [rx.search(line)] if m and _mk_date_from_match(rx, m)]
+              t = line[:min(starts)] if starts else line                 # keep only the text before any date on the line
+              t = re.sub(r"[:\u00b7|\-\u2013\u2014]+", " ", t.lower())
+              t = _STATUS_RE.sub(" ", t)
+              return re.sub(r"\s+", " ", t).strip()
+
+          def _date_only(line):
+              if len(line) > 24:
+                  return None
+              d = dates_in(line)
+              return d[0] if len(d) == 1 else None
+
+          def _scan(lines, i, step):
+              """Nearest date-only line before/after line i, hopping over bare status words (DONE, COMPLETED, UPCOMING...)."""
+              j, hops = i + step, 0
+              while 0 <= j < len(lines) and hops < 3:
+                  d = _date_only(lines[j])
+                  if d:
+                      return d
+                  if _label_key(lines[j]) == "" and not re.search(r"\d", lines[j]):
+                      j += step; hops += 1
+                      continue
+                  return None
+              return None
+
+          def _candidates(lines, labels, words):
+              """Dates that sit next to a label line (date before or after it, or on the same line),
+              plus single-date sentences that mention one of the keywords. Pages repeat these dates in
+              several blocks, so the same real date shows up several times - we vote on it later."""
+              out = []
+              for i, line in enumerate(lines):
+                  key = _label_key(line)
+                  if not key or len(line) > 90:
+                      continue
+                  if key in labels:
+                      same = dates_in(line)
+                      if same:
+                          out.append(same[0])
+                      for step in (1, -1):
+                          d = _scan(lines, i, step)
+                          if d:
+                              out.append(d)
+              for sent in re.split(r"(?<=[.!?])\s+", " ".join(lines)):
+                  low = sent.lower()
+                  if any(w in low for w in words) and "refund" not in low and len(sent) < 400:
+                      d = dates_in(sent)
+                      if len(d) == 1:
+                          out.append(d[0])
+              return out
+
+          def _vote(cands, lo=None, hi=None):
+              vals = [d for d in cands if (not lo or d >= lo) and (not hi or d <= hi)]
+              if not vals:
+                  return None
+              c = Counter(vals); best = max(c.values())
+              return min(d for d, n in c.items() if n == best)
+
+          def _fetch_page(url):
+              req = urllib.request.Request(url, headers={
+                  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+                  "Accept-Language": "en-US,en;q=0.9",
+              })
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  return resp.read().decode("utf-8", errors="ignore")
+
+          _DATE_STATUS = Counter()
+
+          def extract_dates(lines, close_iso=None):
+              a_c = _candidates(lines, _ALLOT_LABELS, ["allotment"])
+              l_c = _candidates(lines, _LIST_LABELS, ["list on", "listing on", "listing date", "to list"])
+              close = None
+              if close_iso:
+                  try:
+                      close = date.fromisoformat(close_iso)
+                  except ValueError:
+                      close = None
+              # SEBI timeline: allotment 1-2 working days after the close, listing by the 3rd working day
+              allot = _vote(a_c, (close + timedelta(days=1)).isoformat() if close else None, (close + timedelta(days=6)).isoformat() if close else None)
+              lo_l = (close + timedelta(days=3)).isoformat() if close else ((date.fromisoformat(allot) + timedelta(days=1)).isoformat() if allot else None)
+              if allot and lo_l and lo_l <= allot:
+                  lo_l = (date.fromisoformat(allot) + timedelta(days=1)).isoformat()
+              listing = _vote(l_c, lo_l, (close + timedelta(days=10)).isoformat() if close else None)
               return allot, listing
+
+          def lookup_tentative_dates(ipo_name, close_raw=None):
+              """Reads ipowatch.in's published (not yet legally final) allotment and listing dates.
+              ipowatch.in was rebuilt in late 2026: the old /<slug>/ page is gone, dates now sit on
+              /<slug>-details/ and /<slug>-allotment-status/ written like "03 Nov 2026". This parser
+              reads any of the formats seen so far and cross-checks the dates against the IPO's close date.
+              Returns (allotment, listing, status) where status is one of:
+                found      - at least one date was read
+                nodates    - the page loaded but has no dates yet (they are published a few days before closing)
+                notfound   - ipowatch.in has no page under this name (retried tomorrow)
+                unreachable - blocked / timed out / layout unreadable (retried on the next run)
+              Writes only the *Tentative fields; confirmed dates stay manual."""
+              slug = ipowatch_slug(ipo_name)
+              close_iso = parse_feed_date(close_raw)
+              urls = [f"https://ipowatch.in/{slug}-details/", f"https://ipowatch.in/{slug}-allotment-status/", f"https://ipowatch.in/{slug}/"]
+              allot = listing = None
+              reached = False; not_found = 0; errs = []
+              all_lines = []
+              for url in urls:
+                  try:
+                      page = _fetch_page(url)
+                  except urllib.error.HTTPError as e:
+                      if e.code == 404:
+                          not_found += 1
+                      else:
+                          errs.append(f"{e.code}")
+                      continue
+                  except Exception as e:
+                      errs.append(str(e)[:60]); continue
+                  reached = True
+                  all_lines += html_to_lines(page)
+                  allot, listing = extract_dates(all_lines, close_iso)
+                  if allot and listing:
+                      break
+                  time.sleep(0.5)
+              if allot or listing:
+                  status = "found"
+              elif reached:
+                  status = "nodates"
+              elif errs:
+                  status = "unreachable"
+              else:
+                  status = "notfound"
+              _DATE_STATUS[status] += 1
+              print(f"  (dates: {ipo_name} -> allotment={allot}, listing={listing} [{status}]{' errors='+','.join(errs) if errs else ''})")
+              time.sleep(0.7)               # courtesy pacing for ipowatch.in
+              return allot, listing, status
 
           def lookup_registrar_via_search(ipo_name, try_index=0):
               """Finds an IPO's registrar with one web search (Tavily), then
@@ -413,14 +553,17 @@ jobs:
               confirmed_listing = prev_ipo.get("listingDate") or ""
               tentative_allot = prev_ipo.get("allotmentDateTentative") or ""
               tentative_listing = prev_ipo.get("listingDateTentative") or ""
-              dates_scraped_today = prev_ipo.get("datesScrapedOn") == today_iso
+              dates_status = prev_ipo.get("datesStatus") or ""
+              # skip only if a *conclusive* attempt (dates read / none published / no such page) already happened today;
+              # a failed or unreadable attempt is retried on the next run
+              dates_scraped_today = prev_ipo.get("datesScrapedOn") == today_iso and dates_status in ("found", "nodates", "notfound")
               if data_complete and (not confirmed_allot or not confirmed_listing) and not dates_scraped_today:
-                  scraped_allot, scraped_listing = lookup_tentative_dates(full_name)
+                  scraped_allot, scraped_listing, dates_status = lookup_tentative_dates(full_name, it.get("close_date"))
                   if scraped_allot and not confirmed_allot:
                       tentative_allot = scraped_allot
                   if scraped_listing and not confirmed_listing:
                       tentative_listing = scraped_listing
-                  dates_scraped_today = True
+                  dates_scraped_today = dates_status in ("found", "nodates", "notfound")
 
               ipo_entry = {
                   "name": full_name,
@@ -432,6 +575,7 @@ jobs:
                   "listingDate": confirmed_listing,
                   "listingDateTentative": tentative_listing,
                   "datesScrapedOn": today_iso if dates_scraped_today else (prev_ipo.get("datesScrapedOn") or ""),
+                  "datesStatus": dates_status,
                   "priceBand": f"₹{price}" if price else "",
                   "maxPrice": price,
                   "lotSize": lot,
@@ -495,6 +639,9 @@ jobs:
           have_dates = sum(1 for i in ipos if i.get("allotmentDate") or i.get("allotmentDateTentative"))
           print(f"::notice::Dates summary: {have_dates}/{len(ipos)} IPOs now have an allotment date (confirmed or tentative) - "
                 f"scraped from ipowatch.in, 0 search credits used")
+          print(f"::notice::ipowatch.in scrape this run: " + ", ".join(f"{k} {v}" for k, v in sorted(_DATE_STATUS.items())) if _DATE_STATUS else "::notice::ipowatch.in scrape this run: nothing needed scraping")
+          if _DATE_STATUS and _DATE_STATUS.get("found", 0) == 0 and (_DATE_STATUS.get("nodates", 0) + _DATE_STATUS.get("unreachable", 0)) > 3:
+              print("::warning::No dates could be read from ipowatch.in this run - its page layout or URLs may have changed again")
           if incomplete:
               print(f"::warning::{len(incomplete)} IPO(s) missing price/lot size from the API: {', '.join(incomplete)}")
           PYEOF
