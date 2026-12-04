@@ -2,10 +2,18 @@ name: Update IPO Data
 
 on:
   schedule:
-    - cron: '30 3 * * *'    # 9:00 AM IST (3:30 UTC)
-    - cron: '30 8 * * *'    # 2:00 PM IST (8:30 UTC)
-    - cron: '30 13 * * *'   # 7:00 PM IST (13:30 UTC)
+    # Hourly from ~7:50 AM to ~9:50 PM IST (02:20-16:20 UTC). GMP moves through
+    # the day, so 3 runs/day left the app hours behind InvestorGain. Minute 20
+    # (not :00) because GitHub delays top-of-hour scheduled runs the most.
+    # Registrar lookups and ipowatch date scrapes are already throttled per IPO,
+    # so extra runs cost only one Parse.bot call each (~15/day).
+    - cron: '20 2-16 * * *'
   workflow_dispatch: {}      # allows manual "Run workflow" button too
+
+# Never let two runs overlap (a slow run + the next hourly one would race on git push).
+concurrency:
+  group: update-ipo-data
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -655,5 +663,6 @@ jobs:
             echo "No changes to commit"
           else
             git commit -m "Auto-update IPO data ($(date -u +'%Y-%m-%d %H:%M UTC'))"
-            git push
+            # If something else pushed meanwhile (e.g. a manual edit), rebase and retry
+            git push || (git pull --rebase -X theirs origin "$(git rev-parse --abbrev-ref HEAD)" && git push)
           fi
