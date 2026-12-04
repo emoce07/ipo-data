@@ -2,13 +2,15 @@ name: Update IPO Data
 
 on:
   schedule:
-    # Hourly from ~7:50 AM to ~9:50 PM IST (02:20-16:20 UTC). GMP moves through
-    # the day, so 3 runs/day left the app hours behind InvestorGain. Minute 20
-    # (not :00) because GitHub delays top-of-hour scheduled runs the most.
-    # Registrar lookups and ipowatch date scrapes are already throttled per IPO,
-    # so extra runs cost only one Parse.bot call each (~15/day).
-    - cron: '20 2-16 * * *'
-  workflow_dispatch: {}      # allows manual "Run workflow" button too
+    # Free Parse.bot plan = 100 calls/month, so budget is ~75 calls/month:
+    # 3 runs on weekdays (~66) + 1 on weekends (~9), leaving ~25 spare for
+    # retries and manual runs. Times are IST. GitHub often starts scheduled
+    # runs 10-60 min late, so each is set slightly early.
+    - cron: '20 3 * * 1-5'   # ~8:50 AM IST  -> ready before IPOs open (10:00)
+    - cron: '20 6 * * 1-5'   # ~11:50 AM IST -> catches the late-morning GMP update
+    - cron: '50 9 * * 1-5'   # ~3:20 PM IST  -> last look before the 5 PM close
+    - cron: '20 6 * * 0,6'   # weekends: one run at ~11:50 AM IST
+  workflow_dispatch: {}      # manual "Run workflow" button (each click uses 1 call)
 
 # Never let two runs overlap (a slow run + the next hourly one would race on git push).
 concurrency:
