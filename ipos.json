@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-08",
-  "updatedAtTime": "2026-12-08T18:49:33.515583+00:00",
+  "updatedAtTime": "2026-12-08T21:37:31.284326+00:00",
   "source": "InvestorGain (via Parse.bot API) — auto-updated",
   "ipos": [
     {
@@ -1869,10 +1869,10 @@
       "priceBand": "₹99",
       "maxPrice": 99,
       "lotSize": 1200,
-      "registrar": "",
+      "registrar": "Link Intime",
       "registrarUrl": "",
-      "registrarTries": 0,
-      "registrarLastTry": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-08T21:37:27.509304+00:00",
       "gmpPercent": 0.0,
       "gmpPrice": null,
       "gmpHistory": [
