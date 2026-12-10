@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09",
-  "updatedAtTime": "2026-12-09T21:25:29.721548+00:00",
+  "updatedAt": "2026-12-10",
+  "updatedAtTime": "2026-12-10T00:26:27.886123+00:00",
   "source": "InvestorGain (via Parse.bot API) — auto-updated",
   "ipos": [
     {
@@ -2024,6 +2024,37 @@
       ],
       "dataComplete": true,
       "ipoSize": "₹16.54 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
+      "name": "Airpro Technology IPO",
+      "company": "Airpro Technology",
+      "openDate": "2026-11-27",
+      "closeDate": "2026-12-01",
+      "allotmentDate": "",
+      "allotmentDateTentative": "",
+      "listingDate": "",
+      "listingDateTentative": "",
+      "datesScrapedOn": "",
+      "datesStatus": "unreachable",
+      "priceBand": "₹99",
+      "maxPrice": 99,
+      "lotSize": 1200,
+      "registrar": "Link Intime",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-10T00:26:00.698876+00:00",
+      "gmpPercent": 0.0,
+      "gmpPrice": null,
+      "gmpHistory": [
+        {
+          "date": "2026-12-10",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹35.64 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     }
   ]
