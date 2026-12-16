@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-16",
-  "updatedAtTime": "2026-12-16T14:38:16.302958+00:00",
+  "updatedAtTime": "2026-12-16T17:24:49.645686+00:00",
   "source": "InvestorGain (via Parse.bot API) — auto-updated",
   "ipos": [
     {
@@ -72,8 +72,8 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-08T14:41:19.489967+00:00",
-      "gmpPercent": 37.8,
-      "gmpPrice": "48",
+      "gmpPercent": 38.58,
+      "gmpPrice": "49",
       "gmpHistory": [
         {
           "date": "2026-12-08",
@@ -117,8 +117,8 @@
         },
         {
           "date": "2026-12-16",
-          "gmpPercent": 37.8,
-          "gmpPrice": "48"
+          "gmpPercent": 38.58,
+          "gmpPrice": "49"
         }
       ],
       "dataComplete": true,
@@ -143,8 +143,8 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-07T13:52:30.255127+00:00",
-      "gmpPercent": 26.07,
-      "gmpPrice": "110",
+      "gmpPercent": 27.01,
+      "gmpPrice": "114",
       "gmpHistory": [
         {
           "date": "2026-12-07",
@@ -193,8 +193,8 @@
         },
         {
           "date": "2026-12-16",
-          "gmpPercent": 26.07,
-          "gmpPrice": "110"
+          "gmpPercent": 27.01,
+          "gmpPrice": "114"
         }
       ],
       "dataComplete": true,
@@ -219,8 +219,8 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-14T19:43:19.520188+00:00",
-      "gmpPercent": 20.71,
-      "gmpPrice": "88",
+      "gmpPercent": 21.18,
+      "gmpPrice": "90",
       "gmpHistory": [
         {
           "date": "2026-12-13",
@@ -239,8 +239,8 @@
         },
         {
           "date": "2026-12-16",
-          "gmpPercent": 20.71,
-          "gmpPrice": "88"
+          "gmpPercent": 21.18,
+          "gmpPrice": "90"
         }
       ],
       "dataComplete": true,
@@ -1099,6 +1099,87 @@
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
+      "name": "Social Worth Technologies IPO",
+      "company": "Social Worth Technologies",
+      "openDate": "2026-12-10",
+      "closeDate": "2026-12-14",
+      "allotmentDate": "",
+      "allotmentDateTentative": "2026-12-15",
+      "listingDate": "",
+      "listingDateTentative": "2026-12-17",
+      "datesScrapedOn": "2026-12-16",
+      "datesStatus": "found",
+      "priceBand": "₹179",
+      "maxPrice": 179,
+      "lotSize": 83,
+      "registrar": "Link Intime",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-07T13:52:51.375858+00:00",
+      "gmpPercent": 1.12,
+      "gmpPrice": "2",
+      "gmpHistory": [
+        {
+          "date": "2026-12-06",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-07",
+          "gmpPercent": 4.19,
+          "gmpPrice": "7.5"
+        },
+        {
+          "date": "2026-12-08",
+          "gmpPercent": 3.91,
+          "gmpPrice": "7"
+        },
+        {
+          "date": "2026-12-09",
+          "gmpPercent": 3.91,
+          "gmpPrice": "7"
+        },
+        {
+          "date": "2026-12-10",
+          "gmpPercent": 3.91,
+          "gmpPrice": "7"
+        },
+        {
+          "date": "2026-12-11",
+          "gmpPercent": 1.12,
+          "gmpPrice": "2"
+        },
+        {
+          "date": "2026-12-12",
+          "gmpPercent": 2.23,
+          "gmpPrice": "4"
+        },
+        {
+          "date": "2026-12-13",
+          "gmpPercent": 2.51,
+          "gmpPrice": "4.5"
+        },
+        {
+          "date": "2026-12-14",
+          "gmpPercent": 3.35,
+          "gmpPrice": "6"
+        },
+        {
+          "date": "2026-12-15",
+          "gmpPercent": 1.12,
+          "gmpPrice": "2"
+        },
+        {
+          "date": "2026-12-16",
+          "gmpPercent": 1.12,
+          "gmpPrice": "2"
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹1418.39 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
       "name": "Svatantra Microfin IPO",
       "company": "Svatantra Microfin",
       "openDate": "2026-12-16",
@@ -1162,87 +1243,6 @@
       ],
       "dataComplete": true,
       "ipoSize": "₹2115.00 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
-      "name": "Social Worth Technologies IPO",
-      "company": "Social Worth Technologies",
-      "openDate": "2026-12-10",
-      "closeDate": "2026-12-14",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-15",
-      "listingDate": "",
-      "listingDateTentative": "2026-12-17",
-      "datesScrapedOn": "2026-12-16",
-      "datesStatus": "found",
-      "priceBand": "₹179",
-      "maxPrice": 179,
-      "lotSize": 83,
-      "registrar": "Link Intime",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-07T13:52:51.375858+00:00",
-      "gmpPercent": 0.89,
-      "gmpPrice": "1.6",
-      "gmpHistory": [
-        {
-          "date": "2026-12-06",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-07",
-          "gmpPercent": 4.19,
-          "gmpPrice": "7.5"
-        },
-        {
-          "date": "2026-12-08",
-          "gmpPercent": 3.91,
-          "gmpPrice": "7"
-        },
-        {
-          "date": "2026-12-09",
-          "gmpPercent": 3.91,
-          "gmpPrice": "7"
-        },
-        {
-          "date": "2026-12-10",
-          "gmpPercent": 3.91,
-          "gmpPrice": "7"
-        },
-        {
-          "date": "2026-12-11",
-          "gmpPercent": 1.12,
-          "gmpPrice": "2"
-        },
-        {
-          "date": "2026-12-12",
-          "gmpPercent": 2.23,
-          "gmpPrice": "4"
-        },
-        {
-          "date": "2026-12-13",
-          "gmpPercent": 2.51,
-          "gmpPrice": "4.5"
-        },
-        {
-          "date": "2026-12-14",
-          "gmpPercent": 3.35,
-          "gmpPrice": "6"
-        },
-        {
-          "date": "2026-12-15",
-          "gmpPercent": 1.12,
-          "gmpPrice": "2"
-        },
-        {
-          "date": "2026-12-16",
-          "gmpPercent": 0.89,
-          "gmpPrice": "1.6"
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹1418.39 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -1511,6 +1511,37 @@
       ],
       "dataComplete": true,
       "ipoSize": "₹281.20 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
+      "name": "Sagar Defence Engineering IPO",
+      "company": "Sagar Defence Engineering",
+      "openDate": "2026-12-22",
+      "closeDate": "2026-12-24",
+      "allotmentDate": "",
+      "allotmentDateTentative": "",
+      "listingDate": "",
+      "listingDateTentative": "",
+      "datesScrapedOn": "",
+      "datesStatus": "",
+      "priceBand": "",
+      "maxPrice": 0,
+      "lotSize": 0,
+      "registrar": "",
+      "registrarUrl": "",
+      "registrarTries": 0,
+      "registrarLastTry": "",
+      "gmpPercent": 0.0,
+      "gmpPrice": "27",
+      "gmpHistory": [
+        {
+          "date": "2026-12-16",
+          "gmpPercent": 0.0,
+          "gmpPrice": "27"
+        }
+      ],
+      "dataComplete": false,
+      "ipoSize": "₹3409.50 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
