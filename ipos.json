@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-17",
-  "updatedAtTime": "2026-12-17T13:28:29.383831+00:00",
+  "updatedAtTime": "2026-12-17T16:07:42.988857+00:00",
   "source": "InvestorGain (via Parse.bot API) — auto-updated",
   "ipos": [
     {
@@ -77,7 +77,7 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-08T14:41:19.489967+00:00",
-      "gmpPercent": 34.65,
+      "gmpPercent": 38.19,
       "gmpPrice": null,
       "gmpHistory": [
         {
@@ -127,48 +127,12 @@
         },
         {
           "date": "2026-12-17",
-          "gmpPercent": 34.65,
+          "gmpPercent": 38.19,
           "gmpPrice": null
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹1329.36 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
-      "name": "Sagar Defence Engineering IPO",
-      "company": "Sagar Defence Engineering",
-      "openDate": "2026-12-22",
-      "closeDate": "2026-12-24",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-28",
-      "listingDate": "",
-      "listingDateTentative": "2026-12-30",
-      "datesScrapedOn": "2026-12-17",
-      "datesStatus": "found",
-      "priceBand": "₹98",
-      "maxPrice": 98,
-      "lotSize": 153,
-      "registrar": "Link Intime",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-17T10:09:07.107527+00:00",
-      "gmpPercent": 27.04,
-      "gmpPrice": null,
-      "gmpHistory": [
-        {
-          "date": "2026-12-16",
-          "gmpPercent": 0.0,
-          "gmpPrice": "27"
-        },
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 27.04,
-          "gmpPrice": null
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹3409.29 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -253,6 +217,42 @@
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
+      "name": "Sagar Defence Engineering IPO",
+      "company": "Sagar Defence Engineering",
+      "openDate": "2026-12-22",
+      "closeDate": "2026-12-24",
+      "allotmentDate": "",
+      "allotmentDateTentative": "2026-12-28",
+      "listingDate": "",
+      "listingDateTentative": "2026-12-30",
+      "datesScrapedOn": "2026-12-17",
+      "datesStatus": "found",
+      "priceBand": "₹98",
+      "maxPrice": 98,
+      "lotSize": 153,
+      "registrar": "Link Intime",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-17T10:09:07.107527+00:00",
+      "gmpPercent": 25.51,
+      "gmpPrice": null,
+      "gmpHistory": [
+        {
+          "date": "2026-12-16",
+          "gmpPercent": 0.0,
+          "gmpPrice": "27"
+        },
+        {
+          "date": "2026-12-17",
+          "gmpPercent": 25.51,
+          "gmpPrice": null
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹3409.29 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
       "name": "Carlsberg India IPO",
       "company": "Carlsberg India",
       "openDate": "2026-12-17",
@@ -270,7 +270,7 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-14T19:43:19.520188+00:00",
-      "gmpPercent": 23.06,
+      "gmpPercent": 24.47,
       "gmpPrice": null,
       "gmpHistory": [
         {
@@ -295,7 +295,7 @@
         },
         {
           "date": "2026-12-17",
-          "gmpPercent": 23.06,
+          "gmpPercent": 24.47,
           "gmpPrice": null
         }
       ],
@@ -405,37 +405,6 @@
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
-      "name": "Supreet Chemicals IPO",
-      "company": "Supreet Chemicals",
-      "openDate": "2026-12-22",
-      "closeDate": "2026-12-24",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-28",
-      "listingDate": "",
-      "listingDateTentative": "2026-12-30",
-      "datesScrapedOn": "2026-12-17",
-      "datesStatus": "found",
-      "priceBand": "₹142",
-      "maxPrice": 142,
-      "lotSize": 105,
-      "registrar": "Link Intime",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-17T10:09:13.121343+00:00",
-      "gmpPercent": 10.56,
-      "gmpPrice": null,
-      "gmpHistory": [
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 10.56,
-          "gmpPrice": null
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹400.00 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
       "name": "Meta Tech Ventures IPO",
       "company": "Meta Tech Ventures",
       "openDate": "2026-12-15",
@@ -494,6 +463,37 @@
       ],
       "dataComplete": true,
       "ipoSize": "₹16.18 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
+      "name": "Supreet Chemicals IPO",
+      "company": "Supreet Chemicals",
+      "openDate": "2026-12-22",
+      "closeDate": "2026-12-24",
+      "allotmentDate": "",
+      "allotmentDateTentative": "2026-12-28",
+      "listingDate": "",
+      "listingDateTentative": "2026-12-30",
+      "datesScrapedOn": "2026-12-17",
+      "datesStatus": "found",
+      "priceBand": "₹142",
+      "maxPrice": 142,
+      "lotSize": 105,
+      "registrar": "Link Intime",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-17T10:09:13.121343+00:00",
+      "gmpPercent": 4.58,
+      "gmpPrice": null,
+      "gmpHistory": [
+        {
+          "date": "2026-12-17",
+          "gmpPercent": 4.58,
+          "gmpPrice": null
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹400.00 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
