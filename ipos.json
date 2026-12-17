@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-17",
-  "updatedAtTime": "2026-12-17T10:09:35.521414+00:00",
+  "updatedAtTime": "2026-12-17T13:28:29.383831+00:00",
   "source": "InvestorGain (via Parse.bot API) — auto-updated",
   "ipos": [
     {
@@ -21,7 +21,7 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-15T07:08:38.101404+00:00",
-      "gmpPercent": 59.74,
+      "gmpPercent": 56.96,
       "gmpPrice": null,
       "gmpHistory": [
         {
@@ -51,7 +51,7 @@
         },
         {
           "date": "2026-12-17",
-          "gmpPercent": 59.74,
+          "gmpPercent": 56.96,
           "gmpPrice": null
         }
       ],
@@ -77,7 +77,7 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-08T14:41:19.489967+00:00",
-      "gmpPercent": 32.28,
+      "gmpPercent": 34.65,
       "gmpPrice": null,
       "gmpHistory": [
         {
@@ -127,7 +127,7 @@
         },
         {
           "date": "2026-12-17",
-          "gmpPercent": 32.28,
+          "gmpPercent": 34.65,
           "gmpPrice": null
         }
       ],
@@ -153,7 +153,7 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-17T10:09:07.107527+00:00",
-      "gmpPercent": 28.57,
+      "gmpPercent": 27.04,
       "gmpPrice": null,
       "gmpHistory": [
         {
@@ -163,7 +163,7 @@
         },
         {
           "date": "2026-12-17",
-          "gmpPercent": 28.57,
+          "gmpPercent": 27.04,
           "gmpPrice": null
         }
       ],
@@ -710,6 +710,62 @@
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
+      "name": "Appl Containers IPO",
+      "company": "Appl Containers",
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "",
+      "allotmentDateTentative": "2026-12-22",
+      "listingDate": "",
+      "listingDateTentative": "2026-12-24",
+      "datesScrapedOn": "2026-12-17",
+      "datesStatus": "found",
+      "priceBand": "₹819",
+      "maxPrice": 819,
+      "lotSize": 18,
+      "registrar": "Bigshare Services",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-11T19:53:03.635048+00:00",
+      "gmpPercent": 2.93,
+      "gmpPrice": null,
+      "gmpHistory": [
+        {
+          "date": "2026-12-12",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-13",
+          "gmpPercent": 2.2,
+          "gmpPrice": "18"
+        },
+        {
+          "date": "2026-12-14",
+          "gmpPercent": 2.2,
+          "gmpPrice": "18"
+        },
+        {
+          "date": "2026-12-15",
+          "gmpPercent": 2.93,
+          "gmpPrice": "24"
+        },
+        {
+          "date": "2026-12-16",
+          "gmpPercent": 3.17,
+          "gmpPrice": "26"
+        },
+        {
+          "date": "2026-12-17",
+          "gmpPercent": 2.93,
+          "gmpPrice": null
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹306.72 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
       "name": "Milestone Gears IPO",
       "company": "Milestone Gears",
       "openDate": "2026-12-08",
@@ -808,62 +864,6 @@
       ],
       "dataComplete": true,
       "ipoSize": "₹975.00 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
-      "name": "Appl Containers IPO",
-      "company": "Appl Containers",
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-22",
-      "listingDate": "",
-      "listingDateTentative": "2026-12-24",
-      "datesScrapedOn": "2026-12-17",
-      "datesStatus": "found",
-      "priceBand": "₹819",
-      "maxPrice": 819,
-      "lotSize": 18,
-      "registrar": "Bigshare Services",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-11T19:53:03.635048+00:00",
-      "gmpPercent": 2.44,
-      "gmpPrice": null,
-      "gmpHistory": [
-        {
-          "date": "2026-12-12",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-13",
-          "gmpPercent": 2.2,
-          "gmpPrice": "18"
-        },
-        {
-          "date": "2026-12-14",
-          "gmpPercent": 2.2,
-          "gmpPrice": "18"
-        },
-        {
-          "date": "2026-12-15",
-          "gmpPercent": 2.93,
-          "gmpPrice": "24"
-        },
-        {
-          "date": "2026-12-16",
-          "gmpPercent": 3.17,
-          "gmpPrice": "26"
-        },
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 2.44,
-          "gmpPrice": null
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹306.72 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -975,6 +975,67 @@
       ],
       "dataComplete": true,
       "ipoSize": "₹550.00 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
+      "name": "Alps Digital Devices IPO",
+      "company": "Alps Digital Devices",
+      "openDate": "2026-12-15",
+      "closeDate": "2026-12-17",
+      "allotmentDate": "",
+      "allotmentDateTentative": "2026-12-18",
+      "listingDate": "",
+      "listingDateTentative": "2026-12-22",
+      "datesScrapedOn": "2026-12-17",
+      "datesStatus": "found",
+      "priceBand": "₹118",
+      "maxPrice": 118,
+      "lotSize": 1200,
+      "registrar": "Cameo Corporate Services",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-10T18:37:44.840983+00:00",
+      "gmpPercent": 1.69,
+      "gmpPrice": null,
+      "gmpHistory": [
+        {
+          "date": "2026-12-11",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-12",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-13",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-14",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-15",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-16",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-17",
+          "gmpPercent": 1.69,
+          "gmpPrice": null
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹56.75 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -1324,6 +1385,77 @@
       ],
       "dataComplete": true,
       "ipoSize": "₹72.75 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
+      "name": "Svatantra Microfin IPO",
+      "company": "Svatantra Microfin",
+      "openDate": "2026-12-16",
+      "closeDate": "2026-12-18",
+      "allotmentDate": "",
+      "allotmentDateTentative": "2026-12-21",
+      "listingDate": "",
+      "listingDateTentative": "2026-12-23",
+      "datesScrapedOn": "2026-12-17",
+      "datesStatus": "found",
+      "priceBand": "₹110",
+      "maxPrice": 110,
+      "lotSize": 136,
+      "registrar": "Link Intime",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-11T19:52:24.787410+00:00",
+      "gmpPercent": 0.91,
+      "gmpPrice": null,
+      "gmpHistory": [
+        {
+          "date": "2026-12-09",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-10",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-11",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-12",
+          "gmpPercent": 5.45,
+          "gmpPrice": "6"
+        },
+        {
+          "date": "2026-12-13",
+          "gmpPercent": 4.55,
+          "gmpPrice": "5"
+        },
+        {
+          "date": "2026-12-14",
+          "gmpPercent": 8.18,
+          "gmpPrice": "9"
+        },
+        {
+          "date": "2026-12-15",
+          "gmpPercent": 5.45,
+          "gmpPrice": "6"
+        },
+        {
+          "date": "2026-12-16",
+          "gmpPercent": 0.91,
+          "gmpPrice": "1"
+        },
+        {
+          "date": "2026-12-17",
+          "gmpPercent": 0.91,
+          "gmpPrice": null
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹2115.00 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -1974,77 +2106,6 @@
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
-      "name": "Svatantra Microfin IPO",
-      "company": "Svatantra Microfin",
-      "openDate": "2026-12-16",
-      "closeDate": "2026-12-18",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-21",
-      "listingDate": "",
-      "listingDateTentative": "2026-12-23",
-      "datesScrapedOn": "2026-12-17",
-      "datesStatus": "found",
-      "priceBand": "₹110",
-      "maxPrice": 110,
-      "lotSize": 136,
-      "registrar": "Link Intime",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-11T19:52:24.787410+00:00",
-      "gmpPercent": 0.0,
-      "gmpPrice": null,
-      "gmpHistory": [
-        {
-          "date": "2026-12-09",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-10",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-11",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-12",
-          "gmpPercent": 5.45,
-          "gmpPrice": "6"
-        },
-        {
-          "date": "2026-12-13",
-          "gmpPercent": 4.55,
-          "gmpPrice": "5"
-        },
-        {
-          "date": "2026-12-14",
-          "gmpPercent": 8.18,
-          "gmpPrice": "9"
-        },
-        {
-          "date": "2026-12-15",
-          "gmpPercent": 5.45,
-          "gmpPrice": "6"
-        },
-        {
-          "date": "2026-12-16",
-          "gmpPercent": 0.91,
-          "gmpPrice": "1"
-        },
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹2115.00 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
       "name": "Paptech Corp IPO",
       "company": "Paptech Corp",
       "openDate": "2026-12-15",
@@ -2098,67 +2159,6 @@
       ],
       "dataComplete": true,
       "ipoSize": "₹39.96 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
-      "name": "Alps Digital Devices IPO",
-      "company": "Alps Digital Devices",
-      "openDate": "2026-12-15",
-      "closeDate": "2026-12-17",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-18",
-      "listingDate": "",
-      "listingDateTentative": "2026-12-22",
-      "datesScrapedOn": "2026-12-17",
-      "datesStatus": "found",
-      "priceBand": "₹118",
-      "maxPrice": 118,
-      "lotSize": 1200,
-      "registrar": "Cameo Corporate Services",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-10T18:37:44.840983+00:00",
-      "gmpPercent": 0.0,
-      "gmpPrice": null,
-      "gmpHistory": [
-        {
-          "date": "2026-12-11",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-12",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-13",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-14",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-15",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-16",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹56.75 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
