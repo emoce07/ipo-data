@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-18",
-  "updatedAtTime": "2026-12-18T13:00:48.828796+00:00",
+  "updatedAtTime": "2026-12-18T15:58:01.915628+00:00",
   "source": "InvestorGain (via Parse.bot API) — auto-updated",
   "ipos": [
     {
@@ -249,7 +249,7 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-14T19:43:19.520188+00:00",
-      "gmpPercent": 22.35,
+      "gmpPercent": 21.18,
       "gmpPrice": null,
       "gmpHistory": [
         {
@@ -279,7 +279,7 @@
         },
         {
           "date": "2026-12-18",
-          "gmpPercent": 22.35,
+          "gmpPercent": 21.18,
           "gmpPrice": null
         }
       ],
@@ -411,7 +411,7 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-10T18:37:50.146549+00:00",
-      "gmpPercent": 10.39,
+      "gmpPercent": 7.79,
       "gmpPrice": null,
       "gmpHistory": [
         {
@@ -451,7 +451,7 @@
         },
         {
           "date": "2026-12-18",
-          "gmpPercent": 10.39,
+          "gmpPercent": 7.79,
           "gmpPrice": null
         }
       ],
@@ -477,7 +477,7 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-17T10:09:07.107527+00:00",
-      "gmpPercent": 9.18,
+      "gmpPercent": 6.63,
       "gmpPrice": null,
       "gmpHistory": [
         {
@@ -492,12 +492,48 @@
         },
         {
           "date": "2026-12-18",
-          "gmpPercent": 9.18,
+          "gmpPercent": 6.63,
           "gmpPrice": null
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹3409.29 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
+      "name": "Supreet Chemicals IPO",
+      "company": "Supreet Chemicals",
+      "openDate": "2026-12-22",
+      "closeDate": "2026-12-24",
+      "allotmentDate": "",
+      "allotmentDateTentative": "2026-12-28",
+      "listingDate": "",
+      "listingDateTentative": "2026-12-30",
+      "datesScrapedOn": "2026-12-18",
+      "datesStatus": "found",
+      "priceBand": "₹142",
+      "maxPrice": 142,
+      "lotSize": 105,
+      "registrar": "Link Intime",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-17T10:09:13.121343+00:00",
+      "gmpPercent": 5.28,
+      "gmpPrice": null,
+      "gmpHistory": [
+        {
+          "date": "2026-12-17",
+          "gmpPercent": 4.58,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-18",
+          "gmpPercent": 5.28,
+          "gmpPrice": null
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹400.00 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -534,42 +570,6 @@
       ],
       "dataComplete": true,
       "ipoSize": "₹134.64 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
-      "name": "Supreet Chemicals IPO",
-      "company": "Supreet Chemicals",
-      "openDate": "2026-12-22",
-      "closeDate": "2026-12-24",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-28",
-      "listingDate": "",
-      "listingDateTentative": "2026-12-30",
-      "datesScrapedOn": "2026-12-18",
-      "datesStatus": "found",
-      "priceBand": "₹142",
-      "maxPrice": 142,
-      "lotSize": 105,
-      "registrar": "Link Intime",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-17T10:09:13.121343+00:00",
-      "gmpPercent": 4.93,
-      "gmpPrice": null,
-      "gmpHistory": [
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 4.58,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-18",
-          "gmpPercent": 4.93,
-          "gmpPrice": null
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹400.00 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
