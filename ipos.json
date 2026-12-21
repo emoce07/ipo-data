@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20",
-  "updatedAtTime": "2026-12-20T12:23:50.193969+00:00",
+  "updatedAt": "2026-12-21",
+  "updatedAtTime": "2026-12-21T10:56:39.486581+00:00",
   "source": "InvestorGain (via Parse.bot API) — auto-updated",
   "ipos": [
     {
@@ -12,7 +12,7 @@
       "allotmentDateTentative": "2026-12-23",
       "listingDate": "",
       "listingDateTentative": "2026-12-28",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹539",
       "maxPrice": 539,
@@ -21,7 +21,7 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-15T07:08:38.101404+00:00",
-      "gmpPercent": 49.35,
+      "gmpPercent": 46.38,
       "gmpPrice": null,
       "gmpHistory": [
         {
@@ -68,6 +68,11 @@
           "date": "2026-12-20",
           "gmpPercent": 49.35,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 46.38,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
@@ -83,7 +88,7 @@
       "allotmentDateTentative": "2026-12-16",
       "listingDate": "",
       "listingDateTentative": "2026-12-18",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹127",
       "maxPrice": 127,
@@ -159,6 +164,11 @@
           "date": "2026-12-20",
           "gmpPercent": 38.98,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 38.98,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
@@ -174,7 +184,7 @@
       "allotmentDateTentative": "2026-12-15",
       "listingDate": "",
       "listingDateTentative": "2026-12-17",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹422",
       "maxPrice": 422,
@@ -255,6 +265,11 @@
           "date": "2026-12-20",
           "gmpPercent": 27.01,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 27.01,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
@@ -270,7 +285,7 @@
       "allotmentDateTentative": "2026-12-22",
       "listingDate": "",
       "listingDateTentative": "2026-12-24",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹425",
       "maxPrice": 425,
@@ -279,7 +294,7 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-14T19:43:19.520188+00:00",
-      "gmpPercent": 20.94,
+      "gmpPercent": 23.53,
       "gmpPrice": null,
       "gmpHistory": [
         {
@@ -321,6 +336,11 @@
           "date": "2026-12-20",
           "gmpPercent": 20.94,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 23.53,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
@@ -336,7 +356,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "nodates",
       "priceBand": "₹240",
       "maxPrice": 240,
@@ -437,10 +457,71 @@
           "date": "2026-12-20",
           "gmpPercent": 10.83,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 10.83,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹153.24 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
+      "name": "Ecofuel Systems India IPO",
+      "company": "Ecofuel Systems India",
+      "openDate": "2026-12-21",
+      "closeDate": "2026-12-23",
+      "allotmentDate": "",
+      "allotmentDateTentative": "",
+      "listingDate": "",
+      "listingDateTentative": "",
+      "datesScrapedOn": "2026-12-21",
+      "datesStatus": "nodates",
+      "priceBand": "₹108",
+      "maxPrice": 108,
+      "lotSize": 1200,
+      "registrar": "Skyline Financial Services",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-16T04:34:47.773591+00:00",
+      "gmpPercent": 9.26,
+      "gmpPrice": null,
+      "gmpHistory": [
+        {
+          "date": "2026-12-16",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-17",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-18",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-19",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-20",
+          "gmpPercent": 4.63,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 9.26,
+          "gmpPrice": null
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹64.83 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -452,7 +533,7 @@
       "allotmentDateTentative": "2026-12-28",
       "listingDate": "",
       "listingDateTentative": "2026-12-30",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹142",
       "maxPrice": 142,
@@ -483,10 +564,71 @@
           "date": "2026-12-20",
           "gmpPercent": 7.04,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 7.04,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹400.00 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
+      "name": "Transline Technologies IPO",
+      "company": "Transline Technologies",
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "allotmentDate": "",
+      "allotmentDateTentative": "2026-12-31",
+      "listingDate": "",
+      "listingDateTentative": "2027-01-04",
+      "datesScrapedOn": "2026-12-21",
+      "datesStatus": "found",
+      "priceBand": "₹265",
+      "maxPrice": 265,
+      "lotSize": 56,
+      "registrar": "Bigshare Services",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-21T10:55:11.877734+00:00",
+      "gmpPercent": 6.79,
+      "gmpPrice": null,
+      "gmpHistory": [
+        {
+          "date": "2026-12-16",
+          "gmpPercent": 0.0,
+          "gmpPrice": "7"
+        },
+        {
+          "date": "2026-12-17",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-18",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-19",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-20",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 6.79,
+          "gmpPrice": null
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹429.07 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -498,7 +640,7 @@
       "allotmentDateTentative": "2026-12-18",
       "listingDate": "",
       "listingDateTentative": "2026-12-22",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹77",
       "maxPrice": 77,
@@ -559,6 +701,11 @@
           "date": "2026-12-20",
           "gmpPercent": 5.19,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 5.19,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
@@ -574,7 +721,7 @@
       "allotmentDateTentative": "2026-12-28",
       "listingDate": "",
       "listingDateTentative": "2026-12-30",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹136",
       "maxPrice": 136,
@@ -605,112 +752,15 @@
           "date": "2026-12-20",
           "gmpPercent": 5.15,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 5.15,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹134.64 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
-      "name": "Ecofuel Systems India IPO",
-      "company": "Ecofuel Systems India",
-      "openDate": "2026-12-21",
-      "closeDate": "2026-12-23",
-      "allotmentDate": "",
-      "allotmentDateTentative": "",
-      "listingDate": "",
-      "listingDateTentative": "",
-      "datesScrapedOn": "2026-12-20",
-      "datesStatus": "nodates",
-      "priceBand": "₹108",
-      "maxPrice": 108,
-      "lotSize": 1200,
-      "registrar": "Skyline Financial Services",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-16T04:34:47.773591+00:00",
-      "gmpPercent": 4.63,
-      "gmpPrice": null,
-      "gmpHistory": [
-        {
-          "date": "2026-12-16",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-18",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-19",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-20",
-          "gmpPercent": 4.63,
-          "gmpPrice": null
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹64.83 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
-      "name": "Sagar Defence Engineering IPO",
-      "company": "Sagar Defence Engineering",
-      "openDate": "2026-12-22",
-      "closeDate": "2026-12-24",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-28",
-      "listingDate": "",
-      "listingDateTentative": "2026-12-30",
-      "datesScrapedOn": "2026-12-20",
-      "datesStatus": "found",
-      "priceBand": "₹98",
-      "maxPrice": 98,
-      "lotSize": 153,
-      "registrar": "Link Intime",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-17T10:09:07.107527+00:00",
-      "gmpPercent": 4.59,
-      "gmpPrice": null,
-      "gmpHistory": [
-        {
-          "date": "2026-12-16",
-          "gmpPercent": 0.0,
-          "gmpPrice": "27"
-        },
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 25.51,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-18",
-          "gmpPercent": 6.63,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-19",
-          "gmpPercent": 5.1,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-20",
-          "gmpPercent": 4.59,
-          "gmpPrice": null
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹3409.29 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -722,7 +772,7 @@
       "allotmentDateTentative": "2026-12-22",
       "listingDate": "",
       "listingDateTentative": "2026-12-24",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹153",
       "maxPrice": 153,
@@ -731,7 +781,7 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-14T19:43:50.622788+00:00",
-      "gmpPercent": 3.92,
+      "gmpPercent": 4.58,
       "gmpPrice": null,
       "gmpHistory": [
         {
@@ -768,10 +818,71 @@
           "date": "2026-12-20",
           "gmpPercent": 3.92,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 4.58,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹293.02 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
+      "name": "Sagar Defence Engineering IPO",
+      "company": "Sagar Defence Engineering",
+      "openDate": "2026-12-22",
+      "closeDate": "2026-12-24",
+      "allotmentDate": "",
+      "allotmentDateTentative": "2026-12-28",
+      "listingDate": "",
+      "listingDateTentative": "2026-12-30",
+      "datesScrapedOn": "2026-12-21",
+      "datesStatus": "found",
+      "priceBand": "₹98",
+      "maxPrice": 98,
+      "lotSize": 153,
+      "registrar": "Link Intime",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-17T10:09:07.107527+00:00",
+      "gmpPercent": 3.83,
+      "gmpPrice": null,
+      "gmpHistory": [
+        {
+          "date": "2026-12-16",
+          "gmpPercent": 0.0,
+          "gmpPrice": "27"
+        },
+        {
+          "date": "2026-12-17",
+          "gmpPercent": 25.51,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-18",
+          "gmpPercent": 6.63,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-19",
+          "gmpPercent": 5.1,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-20",
+          "gmpPercent": 4.59,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 3.83,
+          "gmpPrice": null
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹3409.29 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -783,7 +894,7 @@
       "allotmentDateTentative": "2026-12-22",
       "listingDate": "",
       "listingDateTentative": "2026-12-24",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹819",
       "maxPrice": 819,
@@ -792,7 +903,7 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-11T19:53:03.635048+00:00",
-      "gmpPercent": 3.79,
+      "gmpPercent": 3.05,
       "gmpPrice": null,
       "gmpHistory": [
         {
@@ -839,6 +950,11 @@
           "date": "2026-12-20",
           "gmpPercent": 3.79,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 3.05,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
@@ -854,7 +970,7 @@
       "allotmentDateTentative": "2026-12-21",
       "listingDate": "",
       "listingDateTentative": "2026-12-23",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹72",
       "maxPrice": 72,
@@ -910,136 +1026,15 @@
           "date": "2026-12-20",
           "gmpPercent": 2.78,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 2.78,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹425.00 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
-      "name": "Tmc Transformers (India) IPO",
-      "company": "Tmc Transformers (India)",
-      "openDate": "2026-12-04",
-      "closeDate": "2026-12-08",
-      "allotmentDate": "",
-      "allotmentDateTentative": "",
-      "listingDate": "",
-      "listingDateTentative": "",
-      "datesScrapedOn": "2026-12-20",
-      "datesStatus": "notfound",
-      "priceBand": "₹642",
-      "maxPrice": 642,
-      "lotSize": 23,
-      "registrar": "Link Intime",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-01T04:03:09.101216+00:00",
-      "gmpPercent": 2.18,
-      "gmpPrice": null,
-      "gmpHistory": [
-        {
-          "date": "2026-12-01",
-          "gmpPercent": 12.46,
-          "gmpPrice": "80"
-        },
-        {
-          "date": "2026-12-02",
-          "gmpPercent": 4.24,
-          "gmpPrice": "27.25"
-        },
-        {
-          "date": "2026-12-03",
-          "gmpPercent": 6.39,
-          "gmpPrice": "41"
-        },
-        {
-          "date": "2026-12-04",
-          "gmpPercent": 4.36,
-          "gmpPrice": "28"
-        },
-        {
-          "date": "2026-12-05",
-          "gmpPercent": 5.06,
-          "gmpPrice": "32.5"
-        },
-        {
-          "date": "2026-12-06",
-          "gmpPercent": 4.98,
-          "gmpPrice": "32"
-        },
-        {
-          "date": "2026-12-07",
-          "gmpPercent": 4.21,
-          "gmpPrice": "27"
-        },
-        {
-          "date": "2026-12-08",
-          "gmpPercent": 0.78,
-          "gmpPrice": "5"
-        },
-        {
-          "date": "2026-12-09",
-          "gmpPercent": 0.78,
-          "gmpPrice": "5"
-        },
-        {
-          "date": "2026-12-10",
-          "gmpPercent": 0.78,
-          "gmpPrice": "5"
-        },
-        {
-          "date": "2026-12-11",
-          "gmpPercent": 2.18,
-          "gmpPrice": "14"
-        },
-        {
-          "date": "2026-12-12",
-          "gmpPercent": 2.18,
-          "gmpPrice": "14"
-        },
-        {
-          "date": "2026-12-13",
-          "gmpPercent": 2.18,
-          "gmpPrice": "14"
-        },
-        {
-          "date": "2026-12-14",
-          "gmpPercent": 2.18,
-          "gmpPrice": "14"
-        },
-        {
-          "date": "2026-12-15",
-          "gmpPercent": 2.18,
-          "gmpPrice": "14"
-        },
-        {
-          "date": "2026-12-16",
-          "gmpPercent": 2.18,
-          "gmpPrice": "14"
-        },
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 2.18,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-18",
-          "gmpPercent": 2.18,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-19",
-          "gmpPercent": 2.18,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-20",
-          "gmpPercent": 2.18,
-          "gmpPrice": null
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹550.00 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -1051,7 +1046,7 @@
       "allotmentDateTentative": "2026-12-18",
       "listingDate": "",
       "listingDateTentative": "2026-12-22",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹118",
       "maxPrice": 118,
@@ -1112,6 +1107,11 @@
           "date": "2026-12-20",
           "gmpPercent": 1.69,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 1.69,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
@@ -1127,7 +1127,7 @@
       "allotmentDateTentative": "2026-12-15",
       "listingDate": "",
       "listingDateTentative": "2026-12-17",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹179",
       "maxPrice": 179,
@@ -1213,6 +1213,11 @@
           "date": "2026-12-20",
           "gmpPercent": 1.68,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 1.68,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
@@ -1228,7 +1233,7 @@
       "allotmentDateTentative": "2026-12-21",
       "listingDate": "",
       "listingDateTentative": "2026-12-23",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹110",
       "maxPrice": 110,
@@ -1299,6 +1304,11 @@
           "date": "2026-12-20",
           "gmpPercent": 1.36,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 1.36,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
@@ -1314,7 +1324,7 @@
       "allotmentDateTentative": "2026-12-23",
       "listingDate": "",
       "listingDateTentative": "2026-12-28",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹75",
       "maxPrice": 75,
@@ -1355,6 +1365,11 @@
           "date": "2026-12-20",
           "gmpPercent": 1.33,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 1.33,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
@@ -1370,7 +1385,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "notfound",
       "priceBand": "₹81",
       "maxPrice": 81,
@@ -1466,6 +1481,11 @@
           "date": "2026-12-20",
           "gmpPercent": 1.23,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 1.23,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
@@ -1481,7 +1501,7 @@
       "allotmentDateTentative": "2026-12-18",
       "listingDate": "",
       "listingDateTentative": "2026-12-22",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹194",
       "maxPrice": 194,
@@ -1542,66 +1562,15 @@
           "date": "2026-12-20",
           "gmpPercent": 1.03,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 1.03,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹72.75 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
-      "name": "Harit Industries IPO",
-      "company": "Harit Industries",
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-22",
-      "listingDate": "",
-      "listingDateTentative": "2026-12-24",
-      "datesScrapedOn": "2026-12-20",
-      "datesStatus": "found",
-      "priceBand": "₹120",
-      "maxPrice": 120,
-      "lotSize": 1200,
-      "registrar": "Bigshare Services",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-14T19:44:38.899002+00:00",
-      "gmpPercent": 0.83,
-      "gmpPrice": null,
-      "gmpHistory": [
-        {
-          "date": "2026-12-15",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-16",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-18",
-          "gmpPercent": 2.5,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-19",
-          "gmpPercent": 2.5,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-20",
-          "gmpPercent": 0.83,
-          "gmpPrice": null
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹70.00 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -1613,7 +1582,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "notfound",
       "priceBand": "₹13",
       "maxPrice": 13,
@@ -1694,6 +1663,11 @@
           "date": "2026-12-20",
           "gmpPercent": 0.77,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 0.77,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
@@ -1709,7 +1683,7 @@
       "allotmentDateTentative": "2026-12-16",
       "listingDate": "",
       "listingDateTentative": "2026-12-18",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹178",
       "maxPrice": 178,
@@ -1785,126 +1759,15 @@
           "date": "2026-12-20",
           "gmpPercent": 0.56,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 0.56,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹72.08 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
-      "name": "Aditya Creative Ornaments IPO",
-      "company": "Aditya Creative Ornaments",
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-14",
-      "listingDate": "",
-      "listingDateTentative": "2026-12-16",
-      "datesScrapedOn": "2026-12-20",
-      "datesStatus": "found",
-      "priceBand": "₹106",
-      "maxPrice": 106,
-      "lotSize": 1200,
-      "registrar": "",
-      "registrarUrl": "",
-      "registrarTries": 4,
-      "registrarLastTry": "2026-12-06T15:42:19.546320+00:00",
-      "gmpPercent": 0.47,
-      "gmpPrice": null,
-      "gmpHistory": [
-        {
-          "date": "2026-12-03",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-04",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-05",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-06",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-07",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-08",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-09",
-          "gmpPercent": 1.89,
-          "gmpPrice": "2"
-        },
-        {
-          "date": "2026-12-10",
-          "gmpPercent": 1.89,
-          "gmpPrice": "2"
-        },
-        {
-          "date": "2026-12-11",
-          "gmpPercent": 1.89,
-          "gmpPrice": "2"
-        },
-        {
-          "date": "2026-12-12",
-          "gmpPercent": 0.47,
-          "gmpPrice": "0.5"
-        },
-        {
-          "date": "2026-12-13",
-          "gmpPercent": 0.47,
-          "gmpPrice": "0.5"
-        },
-        {
-          "date": "2026-12-14",
-          "gmpPercent": 0.47,
-          "gmpPrice": "0.5"
-        },
-        {
-          "date": "2026-12-15",
-          "gmpPercent": 0.47,
-          "gmpPrice": "0.5"
-        },
-        {
-          "date": "2026-12-16",
-          "gmpPercent": 0.47,
-          "gmpPrice": "0.5"
-        },
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 0.47,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-18",
-          "gmpPercent": 0.47,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-19",
-          "gmpPercent": 0.47,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-20",
-          "gmpPercent": 0.47,
-          "gmpPrice": null
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹55.08 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -1916,7 +1779,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "notfound",
       "priceBand": "₹152",
       "maxPrice": 152,
@@ -2022,6 +1885,11 @@
           "date": "2026-12-20",
           "gmpPercent": 0.33,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 0.33,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
@@ -2029,54 +1897,34 @@
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
-      "name": "Transline Technologies IPO",
-      "company": "Transline Technologies",
+      "name": "Conceptia Technologies IPO",
+      "company": "Conceptia Technologies",
       "openDate": "2026-12-28",
       "closeDate": "2026-12-30",
       "allotmentDate": "",
-      "allotmentDateTentative": "",
+      "allotmentDateTentative": "2026-12-31",
       "listingDate": "",
-      "listingDateTentative": "",
-      "datesScrapedOn": "",
-      "datesStatus": "",
-      "priceBand": "",
-      "maxPrice": 0,
-      "lotSize": 0,
-      "registrar": "",
+      "listingDateTentative": "2027-01-04",
+      "datesScrapedOn": "2026-12-21",
+      "datesStatus": "found",
+      "priceBand": "₹81",
+      "maxPrice": 81,
+      "lotSize": 1600,
+      "registrar": "Cameo Corporate Services",
       "registrarUrl": "",
-      "registrarTries": 0,
-      "registrarLastTry": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-21T10:56:10.364319+00:00",
       "gmpPercent": 0.0,
       "gmpPrice": null,
       "gmpHistory": [
         {
-          "date": "2026-12-16",
-          "gmpPercent": 0.0,
-          "gmpPrice": "7"
-        },
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-18",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-19",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "gmpPercent": 0.0,
           "gmpPrice": null
         }
       ],
-      "dataComplete": false,
-      "ipoSize": "-",
+      "dataComplete": true,
+      "ipoSize": "₹21.07 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -2088,7 +1936,7 @@
       "allotmentDateTentative": "2026-12-28",
       "listingDate": "",
       "listingDateTentative": "2026-12-30",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹84",
       "maxPrice": 84,
@@ -2119,6 +1967,11 @@
           "date": "2026-12-20",
           "gmpPercent": 0.0,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
@@ -2134,7 +1987,7 @@
       "allotmentDateTentative": "2026-12-24",
       "listingDate": "",
       "listingDateTentative": "2026-12-29",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹72",
       "maxPrice": 72,
@@ -2170,6 +2023,11 @@
           "date": "2026-12-20",
           "gmpPercent": 0.0,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
@@ -2185,7 +2043,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "notfound",
       "priceBand": "₹145",
       "maxPrice": 145,
@@ -2241,10 +2099,76 @@
           "date": "2026-12-20",
           "gmpPercent": 0.0,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹750.00 Cr",
+      "notes": "Auto-synced from InvestorGain via Parse API."
+    },
+    {
+      "name": "Harit Industries IPO",
+      "company": "Harit Industries",
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "",
+      "allotmentDateTentative": "2026-12-22",
+      "listingDate": "",
+      "listingDateTentative": "2026-12-24",
+      "datesScrapedOn": "2026-12-21",
+      "datesStatus": "found",
+      "priceBand": "₹120",
+      "maxPrice": 120,
+      "lotSize": 1200,
+      "registrar": "Bigshare Services",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-14T19:44:38.899002+00:00",
+      "gmpPercent": 0.0,
+      "gmpPrice": null,
+      "gmpHistory": [
+        {
+          "date": "2026-12-15",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-16",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-17",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-18",
+          "gmpPercent": 2.5,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-19",
+          "gmpPercent": 2.5,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-20",
+          "gmpPercent": 0.83,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹70.00 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     },
     {
@@ -2256,7 +2180,7 @@
       "allotmentDateTentative": "2026-12-22",
       "listingDate": "",
       "listingDateTentative": "2026-12-24",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹268",
       "maxPrice": 268,
@@ -2312,6 +2236,11 @@
           "date": "2026-12-20",
           "gmpPercent": 0.0,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
@@ -2327,7 +2256,7 @@
       "allotmentDateTentative": "2026-12-18",
       "listingDate": "",
       "listingDateTentative": "2026-12-22",
-      "datesScrapedOn": "2026-12-20",
+      "datesScrapedOn": "2026-12-21",
       "datesStatus": "found",
       "priceBand": "₹100",
       "maxPrice": 100,
@@ -2383,237 +2312,15 @@
           "date": "2026-12-20",
           "gmpPercent": 0.0,
           "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹39.96 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
-      "name": "Veritas Finance IPO",
-      "company": "Veritas Finance",
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-14",
-      "listingDate": "",
-      "listingDateTentative": "2026-12-16",
-      "datesScrapedOn": "2026-12-20",
-      "datesStatus": "found",
-      "priceBand": "₹351",
-      "maxPrice": 351,
-      "lotSize": 42,
-      "registrar": "KFin Technologies",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-04T04:39:24.239015+00:00",
-      "gmpPercent": 0.0,
-      "gmpPrice": null,
-      "gmpHistory": [
-        {
-          "date": "2026-12-04",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-05",
-          "gmpPercent": 1.99,
-          "gmpPrice": "7"
-        },
-        {
-          "date": "2026-12-06",
-          "gmpPercent": 1.42,
-          "gmpPrice": "5"
-        },
-        {
-          "date": "2026-12-07",
-          "gmpPercent": 1.42,
-          "gmpPrice": "5"
-        },
-        {
-          "date": "2026-12-08",
-          "gmpPercent": 1.42,
-          "gmpPrice": "5"
-        },
-        {
-          "date": "2026-12-09",
-          "gmpPercent": 0.85,
-          "gmpPrice": "3"
-        },
-        {
-          "date": "2026-12-10",
-          "gmpPercent": 0.85,
-          "gmpPrice": "3"
-        },
-        {
-          "date": "2026-12-11",
-          "gmpPercent": 0.85,
-          "gmpPrice": "3"
-        },
-        {
-          "date": "2026-12-12",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-13",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-14",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-15",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-16",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-18",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-19",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-20",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹1183.57 Cr",
-      "notes": "Auto-synced from InvestorGain via Parse API."
-    },
-    {
-      "name": "InCred Holdings IPO",
-      "company": "InCred Holdings",
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-14",
-      "listingDate": "",
-      "listingDateTentative": "2026-12-16",
-      "datesScrapedOn": "2026-12-20",
-      "datesStatus": "found",
-      "priceBand": "₹130",
-      "maxPrice": 130,
-      "lotSize": 115,
-      "registrar": "Link Intime",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-04T04:39:35.451489+00:00",
-      "gmpPercent": 0.0,
-      "gmpPrice": null,
-      "gmpHistory": [
-        {
-          "date": "2026-12-03",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-04",
-          "gmpPercent": 3.08,
-          "gmpPrice": "4"
-        },
-        {
-          "date": "2026-12-05",
-          "gmpPercent": 2.31,
-          "gmpPrice": "3"
-        },
-        {
-          "date": "2026-12-06",
-          "gmpPercent": 1.92,
-          "gmpPrice": "2.5"
-        },
-        {
-          "date": "2026-12-07",
-          "gmpPercent": 1.92,
-          "gmpPrice": "2.5"
-        },
-        {
-          "date": "2026-12-08",
-          "gmpPercent": 1.54,
-          "gmpPrice": "2"
-        },
-        {
-          "date": "2026-12-09",
-          "gmpPercent": 1.54,
-          "gmpPrice": "2"
-        },
-        {
-          "date": "2026-12-10",
-          "gmpPercent": 1.54,
-          "gmpPrice": "2"
-        },
-        {
-          "date": "2026-12-11",
-          "gmpPercent": 0.96,
-          "gmpPrice": "1.25"
-        },
-        {
-          "date": "2026-12-12",
-          "gmpPercent": 0.65,
-          "gmpPrice": "0.85"
-        },
-        {
-          "date": "2026-12-13",
-          "gmpPercent": 0.58,
-          "gmpPrice": "0.75"
-        },
-        {
-          "date": "2026-12-14",
-          "gmpPercent": 0.38,
-          "gmpPrice": "0.5"
-        },
-        {
-          "date": "2026-12-15",
-          "gmpPercent": 0.38,
-          "gmpPrice": "0.5"
-        },
-        {
-          "date": "2026-12-16",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-18",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-19",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-20",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹1494.05 Cr",
       "notes": "Auto-synced from InvestorGain via Parse API."
     }
   ]
