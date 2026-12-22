@@ -1,7 +1,7 @@
 {
   "updatedAt": "2026-12-22",
-  "updatedAtTime": "2026-12-22T16:35:26.700612+00:00",
-  "source": "Parse.bot (details), IPO Guru (GMP)",
+  "updatedAtTime": "2026-12-22T16:38:19.711775+00:00",
+  "source": "Parse.bot, IPO Guru",
   "ipos": [
     {
       "name": "Anjali Labtech IPO",
@@ -21,9 +21,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-15T07:08:38.101404+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 50.28,
+      "gmpPrice": 271.01,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-12",
@@ -78,12 +79,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 50.28,
-          "gmpPrice": null
+          "gmpPrice": 271.01
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹1100.00 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Atomberg Technologies IPO",
@@ -103,9 +104,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-08T14:41:19.489967+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 38.98,
+      "gmpPrice": 49.5,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-08",
@@ -180,12 +182,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 38.98,
-          "gmpPrice": null
+          "gmpPrice": 49.5
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹1329.36 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Lalbaba Engineering IPO",
@@ -205,13 +207,20 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-22T15:10:56.085037+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
-      "gmpHistory": [],
+      "gmpPercent": 27.01,
+      "gmpPrice": 113.98,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
+      "gmpHistory": [
+        {
+          "date": "2026-12-22",
+          "gmpPercent": 27.01,
+          "gmpPrice": 113.98
+        }
+      ],
       "dataComplete": true,
       "ipoSize": "₹967.00 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Conceptia Technologies IPO",
@@ -231,9 +240,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-21T10:56:10.364319+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 24.69,
+      "gmpPrice": 20.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-21",
@@ -243,12 +253,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 24.69,
-          "gmpPrice": null
+          "gmpPrice": 20.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹21.07 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Carlsberg India IPO",
@@ -268,9 +278,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-14T19:43:19.520188+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 22.82,
+      "gmpPrice": 96.98,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-13",
@@ -319,13 +330,13 @@
         },
         {
           "date": "2026-12-22",
-          "gmpPercent": 22.59,
-          "gmpPrice": null
+          "gmpPercent": 22.82,
+          "gmpPrice": 96.98
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹3672.80 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Ecofuel Systems India IPO",
@@ -345,9 +356,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-16T04:34:47.773591+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 15.74,
+      "gmpPrice": 17.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-16",
@@ -382,12 +394,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 15.74,
-          "gmpPrice": null
+          "gmpPrice": 17.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹64.83 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Mehta Hitech IPO",
@@ -407,9 +419,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-03T10:28:48.430075+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 10.83,
+      "gmpPrice": 25.99,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-03",
@@ -509,12 +522,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 10.83,
-          "gmpPrice": null
+          "gmpPrice": 25.99
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹153.24 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Transline Technologies IPO",
@@ -534,9 +547,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-21T10:55:11.877734+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 6.79,
+      "gmpPrice": 17.99,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-16",
@@ -571,69 +585,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 6.79,
-          "gmpPrice": null
+          "gmpPrice": 17.99
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹429.07 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
-    },
-    {
-      "name": "Supreet Chemicals IPO",
-      "company": "Supreet Chemicals",
-      "openDate": "2026-12-22",
-      "closeDate": "2026-12-24",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-28",
-      "listingDate": "",
-      "listingDateTentative": "2026-12-30",
-      "datesScrapedOn": "2026-12-22",
-      "datesStatus": "found",
-      "priceBand": "₹142",
-      "maxPrice": 142,
-      "lotSize": 105,
-      "registrar": "Link Intime",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-17T10:09:13.121343+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
-      "gmpHistory": [
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 4.58,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-18",
-          "gmpPercent": 5.28,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-19",
-          "gmpPercent": 7.04,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-20",
-          "gmpPercent": 7.04,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-21",
-          "gmpPercent": 10.56,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-22",
-          "gmpPercent": 6.34,
-          "gmpPrice": null
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹400.00 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Meta Tech Ventures IPO",
@@ -653,9 +610,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-10T18:37:50.146549+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 5.19,
+      "gmpPrice": 4.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-11",
@@ -715,12 +673,70 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 5.19,
-          "gmpPrice": null
+          "gmpPrice": 4.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹16.18 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
+    },
+    {
+      "name": "Supreet Chemicals IPO",
+      "company": "Supreet Chemicals",
+      "openDate": "2026-12-22",
+      "closeDate": "2026-12-24",
+      "allotmentDate": "",
+      "allotmentDateTentative": "2026-12-28",
+      "listingDate": "",
+      "listingDateTentative": "2026-12-30",
+      "datesScrapedOn": "2026-12-22",
+      "datesStatus": "found",
+      "priceBand": "₹142",
+      "maxPrice": 142,
+      "lotSize": 105,
+      "registrar": "Link Intime",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-17T10:09:13.121343+00:00",
+      "gmpPercent": 4.93,
+      "gmpPrice": 7.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
+      "gmpHistory": [
+        {
+          "date": "2026-12-17",
+          "gmpPercent": 4.58,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-18",
+          "gmpPercent": 5.28,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-19",
+          "gmpPercent": 7.04,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-20",
+          "gmpPercent": 7.04,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 10.56,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-22",
+          "gmpPercent": 4.93,
+          "gmpPrice": 7.0
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹400.00 Cr",
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Ujin Pharma IPO",
@@ -740,9 +756,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-14T19:43:50.622788+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 4.25,
+      "gmpPrice": 6.5,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-14",
@@ -786,13 +803,13 @@
         },
         {
           "date": "2026-12-22",
-          "gmpPercent": 4.58,
-          "gmpPrice": null
+          "gmpPercent": 4.25,
+          "gmpPrice": 6.5
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹293.02 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Appl Containers IPO",
@@ -812,9 +829,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-11T19:53:03.635048+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 2.93,
+      "gmpPrice": 24.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-12",
@@ -868,13 +886,46 @@
         },
         {
           "date": "2026-12-22",
-          "gmpPercent": 3.05,
-          "gmpPrice": null
+          "gmpPercent": 2.93,
+          "gmpPrice": 24.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹306.72 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
+    },
+    {
+      "name": "Milestone Gears IPO",
+      "company": "Milestone Gears",
+      "openDate": "2026-12-08",
+      "closeDate": "2026-12-10",
+      "allotmentDate": "",
+      "allotmentDateTentative": "",
+      "listingDate": "",
+      "listingDateTentative": "",
+      "datesScrapedOn": "2026-12-22",
+      "datesStatus": "nodates",
+      "priceBand": "₹222",
+      "maxPrice": 222,
+      "lotSize": 67,
+      "registrar": "KFin Technologies",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-22T15:11:10.899074+00:00",
+      "gmpPercent": 2.7,
+      "gmpPrice": 5.99,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
+      "gmpHistory": [
+        {
+          "date": "2026-12-22",
+          "gmpPercent": 2.7,
+          "gmpPrice": 5.99
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹975.00 Cr",
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Sillverton Industries IPO",
@@ -894,9 +945,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-11T19:52:05.406526+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 2.08,
+      "gmpPrice": 1.5,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-12",
@@ -950,39 +1002,13 @@
         },
         {
           "date": "2026-12-22",
-          "gmpPercent": 2.78,
-          "gmpPrice": null
+          "gmpPercent": 2.08,
+          "gmpPrice": 1.5
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹425.00 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
-    },
-    {
-      "name": "Milestone Gears IPO",
-      "company": "Milestone Gears",
-      "openDate": "2026-12-08",
-      "closeDate": "2026-12-10",
-      "allotmentDate": "",
-      "allotmentDateTentative": "",
-      "listingDate": "",
-      "listingDateTentative": "",
-      "datesScrapedOn": "2026-12-22",
-      "datesStatus": "nodates",
-      "priceBand": "₹222",
-      "maxPrice": 222,
-      "lotSize": 67,
-      "registrar": "KFin Technologies",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-22T15:11:10.899074+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
-      "gmpHistory": [],
-      "dataComplete": true,
-      "ipoSize": "₹975.00 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Alps Digital Devices IPO",
@@ -1002,9 +1028,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-10T18:37:44.840983+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 1.69,
+      "gmpPrice": 1.99,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-11",
@@ -1064,12 +1091,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 1.69,
-          "gmpPrice": null
+          "gmpPrice": 1.99
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹56.75 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Social Worth Technologies IPO",
@@ -1089,19 +1116,20 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-22T14:22:04.443519+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 1.68,
+      "gmpPrice": 3.01,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-22",
           "gmpPercent": 1.68,
-          "gmpPrice": null
+          "gmpPrice": 3.01
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹1418.39 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Sobo Films Holdings IPO",
@@ -1121,9 +1149,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-04T04:39:16.357796+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 1.23,
+      "gmpPrice": 1.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-04",
@@ -1218,12 +1247,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 1.23,
-          "gmpPrice": null
+          "gmpPrice": 1.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹27.80 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Dasra Healthcare IPO",
@@ -1243,9 +1272,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-10T18:37:55.065295+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 1.03,
+      "gmpPrice": 2.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-11",
@@ -1305,12 +1335,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 1.03,
-          "gmpPrice": null
+          "gmpPrice": 2.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹72.75 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Svatantra Microfin IPO",
@@ -1330,9 +1360,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-11T19:52:24.787410+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.91,
+      "gmpPrice": 1.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-09",
@@ -1402,12 +1433,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 0.91,
-          "gmpPrice": null
+          "gmpPrice": 1.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹2115.00 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "OYO IPO",
@@ -1427,9 +1458,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-07T13:52:37.705314+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.77,
+      "gmpPrice": 0.1,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-07",
@@ -1509,12 +1541,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 0.77,
-          "gmpPrice": null
+          "gmpPrice": 0.1
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹3350.00 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Govindah Nutrition IPO",
@@ -1534,9 +1566,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-08T18:49:16.017820+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.56,
+      "gmpPrice": 1.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-08",
@@ -1611,12 +1644,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 0.56,
-          "gmpPrice": null
+          "gmpPrice": 1.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹72.08 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Sagar Defence Engineering IPO",
@@ -1636,9 +1669,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-17T10:09:07.107527+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.51,
+      "gmpPrice": 0.5,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-16",
@@ -1673,12 +1707,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 0.51,
-          "gmpPrice": null
+          "gmpPrice": 0.5
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹3409.29 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Aditya Creative Ornaments IPO",
@@ -1698,19 +1732,20 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-22T14:22:20.927974+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.47,
+      "gmpPrice": 0.5,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-22",
           "gmpPercent": 0.47,
-          "gmpPrice": null
+          "gmpPrice": 0.5
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹55.08 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Oswal Cables IPO",
@@ -1730,19 +1765,20 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-22T10:31:45.358653+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.0,
+      "gmpPrice": 0.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-22",
           "gmpPercent": 0.0,
-          "gmpPrice": null
+          "gmpPrice": 0.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹435.00 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Shriram Food Industry IPO",
@@ -1762,19 +1798,20 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-22T10:31:48.859507+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.0,
+      "gmpPrice": 0.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-22",
           "gmpPercent": 0.0,
-          "gmpPrice": null
+          "gmpPrice": 0.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹150.43 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Maharaja Polyfab IPO",
@@ -1794,9 +1831,10 @@
       "registrarUrl": "",
       "registrarTries": 4,
       "registrarLastTry": "2026-12-20T12:23:22.866723+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.0,
+      "gmpPrice": 0.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-17",
@@ -1826,12 +1864,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 0.0,
-          "gmpPrice": null
+          "gmpPrice": 0.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹47.47 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Krishna Buildspace IPO",
@@ -1851,9 +1889,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-17T10:09:28.638581+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.0,
+      "gmpPrice": 0.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-17",
@@ -1882,13 +1921,13 @@
         },
         {
           "date": "2026-12-22",
-          "gmpPercent": 7.35,
-          "gmpPrice": null
+          "gmpPercent": 0.0,
+          "gmpPrice": 0.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹134.64 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Neptune Holidays IPO",
@@ -1908,9 +1947,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-16T04:34:55.192356+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.0,
+      "gmpPrice": 0.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-16",
@@ -1945,12 +1985,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 0.0,
-          "gmpPrice": null
+          "gmpPrice": 0.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹33.18 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "NDR InvIT Trust InvIT IPO",
@@ -1970,9 +2010,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-15T07:09:11.898972+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.0,
+      "gmpPrice": 0.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-12",
@@ -2027,12 +2068,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 0.0,
-          "gmpPrice": null
+          "gmpPrice": 0.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹750.00 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Apar Advertisers IPO",
@@ -2052,9 +2093,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-14T19:44:27.358220+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.0,
+      "gmpPrice": 0.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-15",
@@ -2094,12 +2136,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 0.0,
-          "gmpPrice": null
+          "gmpPrice": 0.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹18.80 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Hotel Polo Towers IPO",
@@ -2119,9 +2161,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-14T19:44:33.844961+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.0,
+      "gmpPrice": 0.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-12",
@@ -2176,12 +2219,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 0.0,
-          "gmpPrice": null
+          "gmpPrice": 0.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹418.00 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Harit Industries IPO",
@@ -2201,9 +2244,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-14T19:44:38.899002+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.0,
+      "gmpPrice": 0.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-15",
@@ -2243,12 +2287,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 0.0,
-          "gmpPrice": null
+          "gmpPrice": 0.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹70.00 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Paptech Corp IPO",
@@ -2268,9 +2312,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-11T19:53:09.820415+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.0,
+      "gmpPrice": 0.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-12",
@@ -2325,12 +2370,12 @@
         {
           "date": "2026-12-22",
           "gmpPercent": 0.0,
-          "gmpPrice": null
+          "gmpPrice": 0.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹39.96 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "InCred Holdings IPO",
@@ -2350,19 +2395,20 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-22T14:22:35.780645+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.0,
+      "gmpPrice": 0.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-22",
           "gmpPercent": 0.0,
-          "gmpPrice": null
+          "gmpPrice": 0.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹1494.05 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Veritas Finance IPO",
@@ -2382,19 +2428,20 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-22T14:22:43.876183+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
+      "gmpPercent": 0.0,
+      "gmpPrice": 0.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-22",
           "gmpPercent": 0.0,
-          "gmpPrice": null
+          "gmpPrice": 0.0
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹1183.57 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     },
     {
       "name": "Mother Agri Food IPO",
@@ -2414,13 +2461,20 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-22T15:11:44.118815+00:00",
-      "gmpPercent": null,
-      "gmpPrice": null,
-      "gmpAsOf": "",
-      "gmpHistory": [],
+      "gmpPercent": 0.0,
+      "gmpPrice": 0.0,
+      "gmpAsOf": "2026-12-22",
+      "gmpSource": "parse",
+      "gmpHistory": [
+        {
+          "date": "2026-12-22",
+          "gmpPercent": 0.0,
+          "gmpPrice": 0.0
+        }
+      ],
       "dataComplete": true,
       "ipoSize": "₹26.57 Cr",
-      "notes": "IPO details via Parse API, GMP via IPO Guru."
+      "notes": "IPO details and GMP via Parse API (IPO Guru when available)."
     }
   ]
 }
