@@ -515,6 +515,7 @@ jobs:
           except Exception as e:
               print(f"::warning::IPO Guru GMP fetch failed: {e}")
 
+          today_iso = datetime.now(timezone(timedelta(hours=5, minutes=30))).date().isoformat()
           for it in items:
               name = (it.get("name") or "").strip()
               if not name:
@@ -523,6 +524,17 @@ jobs:
               price = to_int(it.get("price"), "price", full_name)
               lot = to_int(it.get("lot_size"), "lot_size", full_name)
               reading = guru.get(normalize_name(full_name))
+              gmp_source = "guru" if reading else ""
+              # Fallback: Parse's percentage. Its rupee field is ignored (it went
+              # stale), so rupees are worked out from the upper price band.
+              if not reading and it.get("gmp_percent") is not None:
+                  try:
+                      p_pct = float(str(it.get("gmp_percent")).replace("%", ""))
+                      cap = float(str(it.get("price")).replace(",", ""))
+                      reading = (p_pct, round(cap * p_pct / 100, 2), today_iso)
+                      gmp_source = "parse"
+                  except ValueError:
+                      pass
               gmp_pct, gmp_price = (reading[0], reading[1]) if reading else (None, None)
               data_complete = price > 0 and lot > 0
               if not data_complete:
@@ -633,10 +645,11 @@ jobs:
                   "gmpPercent": gmp_pct if gmp_pct is not None else None,
                   "gmpPrice": gmp_price if gmp_price is not None else None,
                   "gmpAsOf": gmp_as_of,
+                  "gmpSource": gmp_source or prev_ipo.get("gmpSource", ""),
                   "gmpHistory": gmp_history,
                   "dataComplete": data_complete,
                   "ipoSize": str(it.get("ipo_size_cr") or it.get("ipo_size") or "").strip(),
-                  "notes": "IPO details via Parse API, GMP via IPO Guru.",
+                  "notes": "IPO details and GMP via Parse API (IPO Guru when available).",
               }
               ipos.append(ipo_entry)
 
@@ -671,7 +684,7 @@ jobs:
           output = {
               "updatedAt": date.today().isoformat(),
               "updatedAtTime": datetime.now(timezone.utc).isoformat(),
-              "source": "Parse.bot (details), IPO Guru (GMP)",
+              "source": "Parse.bot, IPO Guru",
               "ipos": ipos,
           }
 
