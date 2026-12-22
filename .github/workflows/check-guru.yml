@@ -22,8 +22,14 @@ jobs:
               rows = body.get("data") or []
               print(f"::notice::success={body.get('success')} plan={body.get('plan')} "
                     f"rows={len(rows)} top-level keys={list(body)}")
-              for row in rows[:5]:
-                  print("::notice::" + json.dumps(row)[:600])
+              blocks = [(x.get("name"), x.get("gmp") or {}) for x in rows]
+              for key in ("price", "percentage", "updated_at"):
+                  n = sum(1 for _, g in blocks if g.get(key) not in (None, ""))
+                  print(f"::notice::rows with gmp.{key}: {n} of {len(rows)}")
+              filled = [b for b in blocks if b[1].get("price") not in (None, "")]
+              for name, g in (filled or blocks)[:3]:
+                  print("::notice::" + name + " " + json.dumps(
+                      {k: g.get(k) for k in ("price", "percentage", "updated_at_label")}))
           except urllib.error.HTTPError as e:
               print(f"::error::HTTP {e.code}: {e.read().decode(errors='replace')[:600]}")
           except Exception as e:

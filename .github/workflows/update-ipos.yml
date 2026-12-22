@@ -491,10 +491,19 @@ jobs:
                   rows = json.load(r).get("data") or []
               for row in rows:
                   g = row.get("gmp") or {}
-                  try:
-                      rupees = float(str(g.get("price")).replace(",", ""))
-                      pct = float(str(g.get("percentage")).replace(",", "").rstrip("%"))
-                  except ValueError:
+                  def num(v):
+                      m = re.search(r"-?\d+(\.\d+)?", str(v if v is not None else "").replace(",", ""))
+                      return float(m.group()) if m else None
+                  rupees, pct = num(g.get("price")), num(g.get("percentage"))
+                  if rupees is None and pct is None:
+                      continue
+                  # the workflow can work out whichever one is missing from the price band
+                  cap = num(str(row.get("price_band") or "").split("-")[-1]) or num(row.get("issue_price"))
+                  if cap and pct is None:
+                      pct = round(rupees / cap * 100, 2)
+                  if cap and rupees is None:
+                      rupees = round(cap * pct / 100, 2)
+                  if pct is None:
                       continue
                   label = str(g.get("updated_at_label") or "")
                   try:
