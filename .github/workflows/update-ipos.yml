@@ -30,6 +30,7 @@ jobs:
       - name: Fetch live IPO data from InvestorGain (via Parse API) and build ipos.json
         env:
           PARSE_API_KEY: ${{ secrets.PARSE_API_KEY }}
+          IPOGURU_API_KEY: ${{ secrets.IPOGURU_API_KEY }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
         run: |
           python3 - << 'PYEOF'
@@ -481,6 +482,30 @@ jobs:
           incomplete = []
           found_list = []        # (ipo, registrar) found this run
           unresolved = []        # searched this run but no clear answer
+          # ---- GMP comes from IPO Guru only (one call per run) ----
+          guru = {}
+          try:
+              req = urllib.request.Request("https://www.ipoguru.in/api/v2/gmp",
+                  headers={"X-API-KEY": os.environ.get("IPOGURU_API_KEY", ""), "User-Agent": "ipo-ledger/1.0"})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  rows = json.load(r).get("data") or []
+              for row in rows:
+                  g = row.get("gmp") or {}
+                  try:
+                      rupees = float(str(g.get("price")).replace(",", ""))
+                      pct = float(str(g.get("percentage")).replace(",", "").rstrip("%"))
+                  except ValueError:
+                      continue
+                  label = str(g.get("updated_at_label") or "")
+                  try:
+                      as_of = datetime.strptime(label.split(",")[0].strip(), "%d %b %Y").date().isoformat()
+                  except ValueError:
+                      as_of = str(g.get("updated_at") or "")[:10]
+                  guru[normalize_name(row.get("name", ""))] = (pct, rupees, as_of)
+              print(f"::notice::IPO Guru returned GMP for {len(guru)} IPOs")
+          except Exception as e:
+              print(f"::warning::IPO Guru GMP fetch failed: {e}")
+
           for it in items:
               name = (it.get("name") or "").strip()
               if not name:
@@ -488,8 +513,8 @@ jobs:
               full_name = name if name.lower().endswith("ipo") else f"{name} IPO"
               price = to_int(it.get("price"), "price", full_name)
               lot = to_int(it.get("lot_size"), "lot_size", full_name)
-              gmp_pct = it.get("gmp_percent")
-              gmp_price = it.get("gmp_price")
+              reading = guru.get(normalize_name(full_name))
+              gmp_pct, gmp_price = (reading[0], reading[1]) if reading else (None, None)
               data_complete = price > 0 and lot > 0
               if not data_complete:
                   incomplete.append(full_name)
@@ -508,7 +533,7 @@ jobs:
               # Date in IST (not the runner's UTC clock) so "today" matches
               # the calendar day InvestorGain and the user are looking at.
               today_iso = datetime.now(timezone(timedelta(hours=5, minutes=30))).date().isoformat()
-              if gmp_pct is not None or gmp_price is not None:
+              if reading:
                   # Only replace today's entry when this run actually has a
                   # reading — an empty/failed fetch must never wipe a good one.
                   gmp_history = [h for h in gmp_history if h.get("date") != today_iso]
@@ -519,6 +544,9 @@ jobs:
                   })
               # Keep roughly the last 90 days per IPO so this never grows unbounded.
               gmp_history = gmp_history[-90:]
+              gmp_as_of = reading[2] if reading else prev_ipo.get("gmpAsOf", "")
+              if not reading and gmp_as_of:
+                  gmp_pct, gmp_price = prev_ipo.get("gmpPercent"), prev_ipo.get("gmpPrice")
 
               # Registrar: once known (either picked manually in the app, or
               # found by web search on a previous run), it's carried forward and
@@ -595,10 +623,11 @@ jobs:
                   "registrarLastTry": last_try,
                   "gmpPercent": gmp_pct if gmp_pct is not None else None,
                   "gmpPrice": gmp_price if gmp_price is not None else None,
+                  "gmpAsOf": gmp_as_of,
                   "gmpHistory": gmp_history,
                   "dataComplete": data_complete,
                   "ipoSize": str(it.get("ipo_size_cr") or it.get("ipo_size") or "").strip(),
-                  "notes": "Auto-synced from InvestorGain via Parse API.",
+                  "notes": "IPO details via Parse API, GMP via IPO Guru.",
               }
               ipos.append(ipo_entry)
 
@@ -633,7 +662,7 @@ jobs:
           output = {
               "updatedAt": date.today().isoformat(),
               "updatedAtTime": datetime.now(timezone.utc).isoformat(),
-              "source": "InvestorGain (via Parse.bot API) — auto-updated",
+              "source": "Parse.bot (details), IPO Guru (GMP)",
               "ipos": ipos,
           }
 
