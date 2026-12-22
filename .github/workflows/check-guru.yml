@@ -1,0 +1,31 @@
+name: Check IPO Guru
+on: workflow_dispatch
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show what IPO Guru returns
+        env:
+          IPOGURU_API_KEY: ${{ secrets.IPOGURU_API_KEY }}
+        run: |
+          python3 - << 'PYEOF'
+          import json, os, urllib.request, urllib.error
+
+          req = urllib.request.Request(
+              "https://www.ipoguru.in/api/v2/gmp",
+              headers={"X-API-KEY": os.environ.get("IPOGURU_API_KEY", ""),
+                       "User-Agent": "ipo-ledger/1.0"})
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  body = json.load(r)
+              rows = body.get("data") or []
+              print(f"::notice::success={body.get('success')} plan={body.get('plan')} "
+                    f"rows={len(rows)} top-level keys={list(body)}")
+              for row in rows[:5]:
+                  print("::notice::" + json.dumps(row)[:600])
+          except urllib.error.HTTPError as e:
+              print(f"::error::HTTP {e.code}: {e.read().decode(errors='replace')[:600]}")
+          except Exception as e:
+              print(f"::error::{type(e).__name__}: {e}")
+          PYEOF
