@@ -516,6 +516,36 @@ jobs:
               print(f"::warning::IPO Guru GMP fetch failed: {e}")
 
           today_iso = datetime.now(timezone(timedelta(hours=5, minutes=30))).date().isoformat()
+          # ---- Alphave: one page request per run ----
+          alpha = {}
+          try:
+              import html as _h
+              req = urllib.request.Request("https://www.alphave.in/ipo",
+                  headers={"User-Agent": "ipo-ledger/1.0 (personal tracker)"})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  page = r.read().decode("utf-8", "replace")
+              page = re.sub(r"(?is)<(script|style)\b.*?</\1>|<!--.*?-->", "", page)
+              page = re.sub(r"(?i)</?(div|p|li|ul|ol|tr|td|dt|dd|dl|h\d|section|br)\b[^>]*>", "\n", page)
+              page = _h.unescape(re.sub(r"<[^>]+>", "", page))
+              pattern = (r"(?m)^[ \t]*([^\n₹:;]{3,80}?)\s*\((?:mainboard|SME)\)\s*₹\s*([\d,.]+)\s*"
+                         r"\(\s*([+\-−]?[\d.]+)%\s+on\s+the\s+₹[\d,.]+\s+upper\s+band\),?\s+at\s+"
+                         r"(?:\w{3}\s+(\d{1,2}\s+\w{3}),)?")
+              for name, rupees, pct, day in re.findall(pattern, page):
+                  as_of = today_iso
+                  if day:
+                      d = datetime.strptime(f"{day} {today_iso[:4]}", "%d %b %Y").date()
+                      if d.isoformat() > today_iso:
+                          d = d.replace(year=d.year - 1)
+                      as_of = d.isoformat()
+                  sign = -1 if pct[0] in "-−" else 1
+                  alpha[normalize_name(name.strip())] = (
+                      sign * float(pct.lstrip("+-−")), sign * float(rupees.replace(",", "")), as_of)
+              print(f"::notice::Alphave returned GMP for {len(alpha)} IPOs")
+              if not alpha:
+                  print("::warning::Alphave page read but no GMP found - its layout may have changed")
+          except Exception as e:
+              print(f"::warning::Alphave GMP fetch failed: {e}")
+
           for it in items:
               name = (it.get("name") or "").strip()
               if not name:
@@ -525,6 +555,10 @@ jobs:
               lot = to_int(it.get("lot_size"), "lot_size", full_name)
               reading = guru.get(normalize_name(full_name))
               gmp_source = "guru" if reading else ""
+              if not reading:
+                  reading = alpha.get(normalize_name(full_name))
+                  if reading:
+                      gmp_source = "alphave"
               # Fallback: Parse's percentage. Its rupee field is ignored (it went
               # stale), so rupees are worked out from the upper price band.
               if not reading and it.get("gmp_percent") is not None:
@@ -649,7 +683,7 @@ jobs:
                   "gmpHistory": gmp_history,
                   "dataComplete": data_complete,
                   "ipoSize": str(it.get("ipo_size_cr") or it.get("ipo_size") or "").strip(),
-                  "notes": "IPO details and GMP via Parse API (IPO Guru when available).",
+                  "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup.",
               }
               ipos.append(ipo_entry)
 
@@ -684,7 +718,7 @@ jobs:
           output = {
               "updatedAt": date.today().isoformat(),
               "updatedAtTime": datetime.now(timezone.utc).isoformat(),
-              "source": "Parse.bot, IPO Guru",
+              "source": "Parse.bot, Alphave, IPO Guru",
               "ipos": ipos,
           }
 
