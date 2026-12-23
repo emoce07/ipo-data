@@ -1,0 +1,31 @@
+name: Check IPO Guru
+on: workflow_dispatch
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Try the per-IPO GMP endpoint
+        env:
+          IPOGURU_API_KEY: ${{ secrets.IPOGURU_API_KEY }}
+        run: |
+          python3 - << 'PYEOF'
+          import json, os, time, urllib.request, urllib.error
+
+          slugs = ["supreet-chemicals-ipo", "krishna-buildspace-ipo",
+                   "sagar-defence-engineering-ipo"]
+          for i, slug in enumerate(slugs):
+              if i:
+                  time.sleep(65)  # free plan: 1 request per minute
+              req = urllib.request.Request(
+                  f"https://www.ipoguru.in/api/v2/ipos/{slug}/gmp",
+                  headers={"X-API-KEY": os.environ.get("IPOGURU_API_KEY", ""),
+                           "User-Agent": "ipo-ledger/1.0"})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      print(f"::notice::{slug}: " + r.read().decode()[:700])
+              except urllib.error.HTTPError as e:
+                  print(f"::error::{slug}: HTTP {e.code}: {e.read().decode(errors='replace')[:400]}")
+              except Exception as e:
+                  print(f"::error::{slug}: {type(e).__name__}: {e}")
+          PYEOF
