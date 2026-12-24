@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23",
-  "updatedAtTime": "2026-12-23T16:55:11.845996+00:00",
+  "updatedAt": "2026-12-24",
+  "updatedAtTime": "2026-12-24T10:44:34.789293+00:00",
   "source": "Parse.bot, Alphave, IPO Guru",
   "ipos": [
     {
@@ -12,7 +12,7 @@
       "allotmentDateTentative": "2026-12-31",
       "listingDate": "",
       "listingDateTentative": "2027-01-04",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹81",
       "maxPrice": 81,
@@ -23,7 +23,7 @@
       "registrarLastTry": "2026-12-21T10:56:10.364319+00:00",
       "gmpPercent": 24.7,
       "gmpPrice": 20.0,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "alphave",
       "gmpHistory": [
         {
@@ -38,6 +38,11 @@
         },
         {
           "date": "2026-12-23",
+          "gmpPercent": 24.7,
+          "gmpPrice": 20.0
+        },
+        {
+          "date": "2026-12-24",
           "gmpPercent": 24.7,
           "gmpPrice": 20.0
         }
@@ -55,7 +60,7 @@
       "allotmentDateTentative": "2026-12-23",
       "listingDate": "",
       "listingDateTentative": "2026-12-28",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹539",
       "maxPrice": 539,
@@ -128,6 +133,11 @@
           "date": "2026-12-23",
           "gmpPercent": 50.3,
           "gmpPrice": 271.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 50.3,
+          "gmpPrice": 271.0
         }
       ],
       "dataComplete": true,
@@ -143,7 +153,7 @@
       "allotmentDateTentative": "2026-12-22",
       "listingDate": "",
       "listingDateTentative": "2026-12-24",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹425",
       "maxPrice": 425,
@@ -152,10 +162,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-14T19:43:19.520188+00:00",
-      "gmpPercent": 23.1,
-      "gmpPrice": 98.0,
-      "gmpAsOf": "2026-12-22",
-      "gmpSource": "alphave",
+      "gmpPercent": 30.35,
+      "gmpPrice": 128.99,
+      "gmpAsOf": "2026-12-24",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-13",
@@ -211,6 +221,11 @@
           "date": "2026-12-23",
           "gmpPercent": 23.1,
           "gmpPrice": 98.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 30.35,
+          "gmpPrice": 128.99
         }
       ],
       "dataComplete": true,
@@ -226,7 +241,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "nodates",
       "priceBand": "₹108",
       "maxPrice": 108,
@@ -237,7 +252,7 @@
       "registrarLastTry": "2026-12-16T04:34:47.773591+00:00",
       "gmpPercent": 11.11,
       "gmpPrice": 12.0,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
@@ -279,6 +294,11 @@
           "date": "2026-12-23",
           "gmpPercent": 11.11,
           "gmpPrice": 12.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 11.11,
+          "gmpPrice": 12.0
         }
       ],
       "dataComplete": true,
@@ -294,7 +314,7 @@
       "allotmentDateTentative": "2026-12-31",
       "listingDate": "",
       "listingDateTentative": "2027-01-04",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹265",
       "maxPrice": 265,
@@ -305,7 +325,7 @@
       "registrarLastTry": "2026-12-21T10:55:11.877734+00:00",
       "gmpPercent": 6.8,
       "gmpPrice": 18.0,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "alphave",
       "gmpHistory": [
         {
@@ -347,6 +367,11 @@
           "date": "2026-12-23",
           "gmpPercent": 6.8,
           "gmpPrice": 18.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 6.8,
+          "gmpPrice": 18.0
         }
       ],
       "dataComplete": true,
@@ -362,7 +387,7 @@
       "allotmentDateTentative": "2026-12-18",
       "listingDate": "",
       "listingDateTentative": "2026-12-22",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹77",
       "maxPrice": 77,
@@ -373,7 +398,7 @@
       "registrarLastTry": "2026-12-10T18:37:50.146549+00:00",
       "gmpPercent": 5.19,
       "gmpPrice": 4.0,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
@@ -440,6 +465,11 @@
           "date": "2026-12-23",
           "gmpPercent": 5.19,
           "gmpPrice": 4.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 5.19,
+          "gmpPrice": 4.0
         }
       ],
       "dataComplete": true,
@@ -455,7 +485,7 @@
       "allotmentDateTentative": "2026-12-22",
       "listingDate": "",
       "listingDateTentative": "2026-12-24",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹153",
       "maxPrice": 153,
@@ -464,10 +494,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-14T19:43:50.622788+00:00",
-      "gmpPercent": 4.6,
-      "gmpPrice": 7.0,
-      "gmpAsOf": "2026-12-22",
-      "gmpSource": "alphave",
+      "gmpPercent": 4.25,
+      "gmpPrice": 6.5,
+      "gmpAsOf": "2026-12-24",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-14",
@@ -518,73 +548,15 @@
           "date": "2026-12-23",
           "gmpPercent": 4.6,
           "gmpPrice": 7.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 4.25,
+          "gmpPrice": 6.5
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹293.02 Cr",
-      "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
-    },
-    {
-      "name": "Supreet Chemicals IPO",
-      "company": "Supreet Chemicals",
-      "openDate": "2026-12-22",
-      "closeDate": "2026-12-24",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-28",
-      "listingDate": "",
-      "listingDateTentative": "2026-12-30",
-      "datesScrapedOn": "2026-12-23",
-      "datesStatus": "found",
-      "priceBand": "₹142",
-      "maxPrice": 142,
-      "lotSize": 105,
-      "registrar": "Link Intime",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-17T10:09:13.121343+00:00",
-      "gmpPercent": 10.6,
-      "gmpPrice": 15.0,
-      "gmpAsOf": "2026-12-23",
-      "gmpSource": "alphave",
-      "gmpHistory": [
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 4.58,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-18",
-          "gmpPercent": 5.28,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-19",
-          "gmpPercent": 7.04,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-20",
-          "gmpPercent": 7.04,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-21",
-          "gmpPercent": 10.56,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-22",
-          "gmpPercent": 4.93,
-          "gmpPrice": 7.0
-        },
-        {
-          "date": "2026-12-23",
-          "gmpPercent": 10.6,
-          "gmpPrice": 15.0
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹400.00 Cr",
       "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
     },
     {
@@ -596,7 +568,7 @@
       "allotmentDateTentative": "2026-12-22",
       "listingDate": "",
       "listingDateTentative": "2026-12-24",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹819",
       "maxPrice": 819,
@@ -605,10 +577,10 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-11T19:53:03.635048+00:00",
-      "gmpPercent": 3.1,
-      "gmpPrice": 25.0,
-      "gmpAsOf": "2026-12-22",
-      "gmpSource": "alphave",
+      "gmpPercent": 3.42,
+      "gmpPrice": 28.01,
+      "gmpAsOf": "2026-12-24",
+      "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-12",
@@ -669,6 +641,11 @@
           "date": "2026-12-23",
           "gmpPercent": 3.1,
           "gmpPrice": 25.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 3.42,
+          "gmpPrice": 28.01
         }
       ],
       "dataComplete": true,
@@ -676,66 +653,71 @@
       "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
     },
     {
-      "name": "Krishna Buildspace IPO",
-      "company": "Krishna Buildspace",
+      "name": "Supreet Chemicals IPO",
+      "company": "Supreet Chemicals",
       "openDate": "2026-12-22",
       "closeDate": "2026-12-24",
       "allotmentDate": "",
       "allotmentDateTentative": "2026-12-28",
       "listingDate": "",
       "listingDateTentative": "2026-12-30",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
-      "priceBand": "₹136",
-      "maxPrice": 136,
-      "lotSize": 110,
+      "priceBand": "₹142",
+      "maxPrice": 142,
+      "lotSize": 105,
       "registrar": "Link Intime",
       "registrarUrl": "",
       "registrarTries": 1,
-      "registrarLastTry": "2026-12-17T10:09:28.638581+00:00",
-      "gmpPercent": 7.4,
-      "gmpPrice": 10.0,
-      "gmpAsOf": "2026-12-23",
+      "registrarLastTry": "2026-12-17T10:09:13.121343+00:00",
+      "gmpPercent": 10.6,
+      "gmpPrice": 15.0,
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "alphave",
       "gmpHistory": [
         {
           "date": "2026-12-17",
-          "gmpPercent": 0.0,
+          "gmpPercent": 4.58,
           "gmpPrice": null
         },
         {
           "date": "2026-12-18",
-          "gmpPercent": 5.15,
+          "gmpPercent": 5.28,
           "gmpPrice": null
         },
         {
           "date": "2026-12-19",
-          "gmpPercent": 5.15,
+          "gmpPercent": 7.04,
           "gmpPrice": null
         },
         {
           "date": "2026-12-20",
-          "gmpPercent": 5.15,
+          "gmpPercent": 7.04,
           "gmpPrice": null
         },
         {
           "date": "2026-12-21",
-          "gmpPercent": 5.15,
+          "gmpPercent": 10.56,
           "gmpPrice": null
         },
         {
           "date": "2026-12-22",
-          "gmpPercent": 0.0,
-          "gmpPrice": 0.0
+          "gmpPercent": 4.93,
+          "gmpPrice": 7.0
         },
         {
           "date": "2026-12-23",
-          "gmpPercent": 7.4,
-          "gmpPrice": 10.0
+          "gmpPercent": 10.6,
+          "gmpPrice": 15.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 10.6,
+          "gmpPrice": 15.0
         }
       ],
       "dataComplete": true,
-      "ipoSize": "₹134.64 Cr",
+      "ipoSize": "₹400.00 Cr",
       "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
     },
     {
@@ -747,7 +729,7 @@
       "allotmentDateTentative": "2026-12-21",
       "listingDate": "",
       "listingDateTentative": "2026-12-23",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹72",
       "maxPrice": 72,
@@ -758,7 +740,7 @@
       "registrarLastTry": "2026-12-11T19:52:05.406526+00:00",
       "gmpPercent": 2.08,
       "gmpPrice": 1.5,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
@@ -820,6 +802,11 @@
           "date": "2026-12-23",
           "gmpPercent": 2.08,
           "gmpPrice": 1.5
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 2.08,
+          "gmpPrice": 1.5
         }
       ],
       "dataComplete": true,
@@ -835,7 +822,7 @@
       "allotmentDateTentative": "2026-12-18",
       "listingDate": "",
       "listingDateTentative": "2026-12-22",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹118",
       "maxPrice": 118,
@@ -846,7 +833,7 @@
       "registrarLastTry": "2026-12-10T18:37:44.840983+00:00",
       "gmpPercent": 1.69,
       "gmpPrice": 1.99,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
@@ -913,10 +900,83 @@
           "date": "2026-12-23",
           "gmpPercent": 1.69,
           "gmpPrice": 1.99
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 1.69,
+          "gmpPrice": 1.99
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹56.75 Cr",
+      "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
+    },
+    {
+      "name": "Krishna Buildspace IPO",
+      "company": "Krishna Buildspace",
+      "openDate": "2026-12-22",
+      "closeDate": "2026-12-24",
+      "allotmentDate": "",
+      "allotmentDateTentative": "2026-12-28",
+      "listingDate": "",
+      "listingDateTentative": "2026-12-30",
+      "datesScrapedOn": "2026-12-24",
+      "datesStatus": "found",
+      "priceBand": "₹136",
+      "maxPrice": 136,
+      "lotSize": 110,
+      "registrar": "Link Intime",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-17T10:09:28.638581+00:00",
+      "gmpPercent": 7.4,
+      "gmpPrice": 10.0,
+      "gmpAsOf": "2026-12-24",
+      "gmpSource": "alphave",
+      "gmpHistory": [
+        {
+          "date": "2026-12-17",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-18",
+          "gmpPercent": 5.15,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-19",
+          "gmpPercent": 5.15,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-20",
+          "gmpPercent": 5.15,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 5.15,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-22",
+          "gmpPercent": 0.0,
+          "gmpPrice": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "gmpPercent": 7.4,
+          "gmpPrice": 10.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 7.4,
+          "gmpPrice": 10.0
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹134.64 Cr",
       "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
     },
     {
@@ -928,7 +988,7 @@
       "allotmentDateTentative": "2026-12-21",
       "listingDate": "",
       "listingDateTentative": "2026-12-23",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹110",
       "maxPrice": 110,
@@ -939,7 +999,7 @@
       "registrarLastTry": "2026-12-11T19:52:24.787410+00:00",
       "gmpPercent": 1.36,
       "gmpPrice": 1.5,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
@@ -1016,138 +1076,15 @@
           "date": "2026-12-23",
           "gmpPercent": 1.36,
           "gmpPrice": 1.5
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 1.36,
+          "gmpPrice": 1.5
         }
       ],
       "dataComplete": true,
       "ipoSize": "₹2115.00 Cr",
-      "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
-    },
-    {
-      "name": "Sobo Films Holdings IPO",
-      "company": "Sobo Films Holdings",
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "allotmentDate": "",
-      "allotmentDateTentative": "",
-      "listingDate": "",
-      "listingDateTentative": "",
-      "datesScrapedOn": "2026-12-23",
-      "datesStatus": "notfound",
-      "priceBand": "₹81",
-      "maxPrice": 81,
-      "lotSize": 1600,
-      "registrar": "Bigshare Services",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-04T04:39:16.357796+00:00",
-      "gmpPercent": 1.23,
-      "gmpPrice": 1.0,
-      "gmpAsOf": "2026-12-23",
-      "gmpSource": "parse",
-      "gmpHistory": [
-        {
-          "date": "2026-12-04",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-05",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-06",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-07",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-08",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-09",
-          "gmpPercent": 8.64,
-          "gmpPrice": "7"
-        },
-        {
-          "date": "2026-12-10",
-          "gmpPercent": 8.64,
-          "gmpPrice": "7"
-        },
-        {
-          "date": "2026-12-11",
-          "gmpPercent": 13.58,
-          "gmpPrice": "11"
-        },
-        {
-          "date": "2026-12-12",
-          "gmpPercent": 1.23,
-          "gmpPrice": "1"
-        },
-        {
-          "date": "2026-12-13",
-          "gmpPercent": 1.23,
-          "gmpPrice": "1"
-        },
-        {
-          "date": "2026-12-14",
-          "gmpPercent": 1.23,
-          "gmpPrice": "1"
-        },
-        {
-          "date": "2026-12-15",
-          "gmpPercent": 1.23,
-          "gmpPrice": "1"
-        },
-        {
-          "date": "2026-12-16",
-          "gmpPercent": 1.23,
-          "gmpPrice": "1"
-        },
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 1.23,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-18",
-          "gmpPercent": 1.23,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-19",
-          "gmpPercent": 1.23,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-20",
-          "gmpPercent": 1.23,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-21",
-          "gmpPercent": 1.23,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-22",
-          "gmpPercent": 1.23,
-          "gmpPrice": 1.0
-        },
-        {
-          "date": "2026-12-23",
-          "gmpPercent": 1.23,
-          "gmpPrice": 1.0
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹27.80 Cr",
       "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
     },
     {
@@ -1159,7 +1096,7 @@
       "allotmentDateTentative": "2026-12-18",
       "listingDate": "",
       "listingDateTentative": "2026-12-22",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹194",
       "maxPrice": 194,
@@ -1170,7 +1107,7 @@
       "registrarLastTry": "2026-12-10T18:37:55.065295+00:00",
       "gmpPercent": 1.03,
       "gmpPrice": 2.0,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
@@ -1235,6 +1172,11 @@
         },
         {
           "date": "2026-12-23",
+          "gmpPercent": 1.03,
+          "gmpPrice": 2.0
+        },
+        {
+          "date": "2026-12-24",
           "gmpPercent": 1.03,
           "gmpPrice": 2.0
         }
@@ -1252,7 +1194,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "notfound",
       "priceBand": "₹13",
       "maxPrice": 13,
@@ -1263,7 +1205,7 @@
       "registrarLastTry": "2026-12-07T13:52:37.705314+00:00",
       "gmpPercent": 0.77,
       "gmpPrice": 0.1,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
@@ -1350,6 +1292,11 @@
           "date": "2026-12-23",
           "gmpPercent": 0.77,
           "gmpPrice": 0.1
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 0.77,
+          "gmpPrice": 0.1
         }
       ],
       "dataComplete": true,
@@ -1365,7 +1312,7 @@
       "allotmentDateTentative": "2026-12-28",
       "listingDate": "",
       "listingDateTentative": "2026-12-30",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹98",
       "maxPrice": 98,
@@ -1376,7 +1323,7 @@
       "registrarLastTry": "2026-12-17T10:09:07.107527+00:00",
       "gmpPercent": 1.0,
       "gmpPrice": 1.0,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "alphave",
       "gmpHistory": [
         {
@@ -1418,6 +1365,11 @@
           "date": "2026-12-23",
           "gmpPercent": 1.0,
           "gmpPrice": 1.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 1.0,
+          "gmpPrice": 1.0
         }
       ],
       "dataComplete": true,
@@ -1433,7 +1385,7 @@
       "allotmentDateTentative": "2026-12-31",
       "listingDate": "",
       "listingDateTentative": "2027-01-04",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹106",
       "maxPrice": 106,
@@ -1444,7 +1396,7 @@
       "registrarLastTry": "2026-12-22T10:31:45.358653+00:00",
       "gmpPercent": 0.0,
       "gmpPrice": 0.0,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
@@ -1454,6 +1406,11 @@
         },
         {
           "date": "2026-12-23",
+          "gmpPercent": 0.0,
+          "gmpPrice": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "gmpPercent": 0.0,
           "gmpPrice": 0.0
         }
@@ -1471,7 +1428,7 @@
       "allotmentDateTentative": "2026-12-31",
       "listingDate": "",
       "listingDateTentative": "2027-01-04",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹57",
       "maxPrice": 57,
@@ -1482,7 +1439,7 @@
       "registrarLastTry": "2026-12-22T10:31:48.859507+00:00",
       "gmpPercent": 0.0,
       "gmpPrice": 0.0,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
@@ -1492,6 +1449,11 @@
         },
         {
           "date": "2026-12-23",
+          "gmpPercent": 0.0,
+          "gmpPrice": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "gmpPercent": 0.0,
           "gmpPrice": 0.0
         }
@@ -1509,7 +1471,7 @@
       "allotmentDateTentative": "2026-12-31",
       "listingDate": "",
       "listingDateTentative": "2027-01-04",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹63",
       "maxPrice": 63,
@@ -1520,11 +1482,16 @@
       "registrarLastTry": "2026-12-23T10:30:52.780752+00:00",
       "gmpPercent": 0.0,
       "gmpPrice": 0.0,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
           "date": "2026-12-23",
+          "gmpPercent": 0.0,
+          "gmpPrice": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "gmpPercent": 0.0,
           "gmpPrice": 0.0
         }
@@ -1542,7 +1509,7 @@
       "allotmentDateTentative": "2026-12-28",
       "listingDate": "",
       "listingDateTentative": "2026-12-30",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹84",
       "maxPrice": 84,
@@ -1553,7 +1520,7 @@
       "registrarLastTry": "2026-12-20T12:23:22.866723+00:00",
       "gmpPercent": 0.0,
       "gmpPrice": 0.0,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
@@ -1588,6 +1555,11 @@
         },
         {
           "date": "2026-12-23",
+          "gmpPercent": 0.0,
+          "gmpPrice": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "gmpPercent": 0.0,
           "gmpPrice": 0.0
         }
@@ -1605,7 +1577,7 @@
       "allotmentDateTentative": "2026-12-24",
       "listingDate": "",
       "listingDateTentative": "2026-12-29",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹72",
       "maxPrice": 72,
@@ -1616,7 +1588,7 @@
       "registrarLastTry": "2026-12-16T04:34:55.192356+00:00",
       "gmpPercent": 0.0,
       "gmpPrice": 0.0,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
@@ -1656,6 +1628,11 @@
         },
         {
           "date": "2026-12-23",
+          "gmpPercent": 0.0,
+          "gmpPrice": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "gmpPercent": 0.0,
           "gmpPrice": 0.0
         }
@@ -1673,7 +1650,7 @@
       "allotmentDateTentative": "2026-12-23",
       "listingDate": "",
       "listingDateTentative": "2026-12-28",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹75",
       "maxPrice": 75,
@@ -1684,7 +1661,7 @@
       "registrarLastTry": "2026-12-14T19:44:27.358220+00:00",
       "gmpPercent": 0.0,
       "gmpPrice": 0.0,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
@@ -1729,6 +1706,11 @@
         },
         {
           "date": "2026-12-23",
+          "gmpPercent": 0.0,
+          "gmpPrice": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "gmpPercent": 0.0,
           "gmpPrice": 0.0
         }
@@ -1746,7 +1728,7 @@
       "allotmentDateTentative": "",
       "listingDate": "",
       "listingDateTentative": "",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "notfound",
       "priceBand": "₹145",
       "maxPrice": 145,
@@ -1757,7 +1739,7 @@
       "registrarLastTry": "2026-12-15T07:09:11.898972+00:00",
       "gmpPercent": 0.0,
       "gmpPrice": 0.0,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
@@ -1817,6 +1799,11 @@
         },
         {
           "date": "2026-12-23",
+          "gmpPercent": 0.0,
+          "gmpPrice": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "gmpPercent": 0.0,
           "gmpPrice": 0.0
         }
@@ -1834,7 +1821,7 @@
       "allotmentDateTentative": "2026-12-22",
       "listingDate": "",
       "listingDateTentative": "2026-12-24",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹268",
       "maxPrice": 268,
@@ -1845,7 +1832,7 @@
       "registrarLastTry": "2026-12-14T19:44:33.844961+00:00",
       "gmpPercent": 0.0,
       "gmpPrice": 0.0,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
@@ -1907,6 +1894,11 @@
           "date": "2026-12-23",
           "gmpPercent": 0.0,
           "gmpPrice": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 0.0,
+          "gmpPrice": 0.0
         }
       ],
       "dataComplete": true,
@@ -1922,7 +1914,7 @@
       "allotmentDateTentative": "2026-12-22",
       "listingDate": "",
       "listingDateTentative": "2026-12-24",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹120",
       "maxPrice": 120,
@@ -1933,7 +1925,7 @@
       "registrarLastTry": "2026-12-14T19:44:38.899002+00:00",
       "gmpPercent": 0.0,
       "gmpPrice": 0.0,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
@@ -1980,6 +1972,11 @@
           "date": "2026-12-23",
           "gmpPercent": 0.0,
           "gmpPrice": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 0.0,
+          "gmpPrice": 0.0
         }
       ],
       "dataComplete": true,
@@ -1995,7 +1992,7 @@
       "allotmentDateTentative": "2026-12-18",
       "listingDate": "",
       "listingDateTentative": "2026-12-22",
-      "datesScrapedOn": "2026-12-23",
+      "datesScrapedOn": "2026-12-24",
       "datesStatus": "found",
       "priceBand": "₹100",
       "maxPrice": 100,
@@ -2006,7 +2003,7 @@
       "registrarLastTry": "2026-12-11T19:53:09.820415+00:00",
       "gmpPercent": 0.0,
       "gmpPrice": 0.0,
-      "gmpAsOf": "2026-12-23",
+      "gmpAsOf": "2026-12-24",
       "gmpSource": "parse",
       "gmpHistory": [
         {
@@ -2066,6 +2063,11 @@
         },
         {
           "date": "2026-12-23",
+          "gmpPercent": 0.0,
+          "gmpPrice": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "gmpPercent": 0.0,
           "gmpPrice": 0.0
         }
