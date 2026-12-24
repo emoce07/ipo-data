@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-24",
-  "updatedAtTime": "2026-12-24T10:44:34.789293+00:00",
+  "updatedAtTime": "2026-12-24T14:06:40.708304+00:00",
   "source": "Parse.bot, Alphave, IPO Guru",
   "ipos": [
     {
@@ -477,6 +477,74 @@
       "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
     },
     {
+      "name": "Supreet Chemicals IPO",
+      "company": "Supreet Chemicals",
+      "openDate": "2026-12-22",
+      "closeDate": "2026-12-24",
+      "allotmentDate": "",
+      "allotmentDateTentative": "2026-12-28",
+      "listingDate": "",
+      "listingDateTentative": "2026-12-30",
+      "datesScrapedOn": "2026-12-24",
+      "datesStatus": "found",
+      "priceBand": "₹142",
+      "maxPrice": 142,
+      "lotSize": 105,
+      "registrar": "Link Intime",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-17T10:09:13.121343+00:00",
+      "gmpPercent": 10.6,
+      "gmpPrice": 15.0,
+      "gmpAsOf": "2026-12-24",
+      "gmpSource": "alphave",
+      "gmpHistory": [
+        {
+          "date": "2026-12-17",
+          "gmpPercent": 4.58,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-18",
+          "gmpPercent": 5.28,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-19",
+          "gmpPercent": 7.04,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-20",
+          "gmpPercent": 7.04,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 10.56,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-22",
+          "gmpPercent": 4.93,
+          "gmpPrice": 7.0
+        },
+        {
+          "date": "2026-12-23",
+          "gmpPercent": 10.6,
+          "gmpPrice": 15.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 10.6,
+          "gmpPrice": 15.0
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹400.00 Cr",
+      "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
+    },
+    {
       "name": "Ujin Pharma IPO",
       "company": "Ujin Pharma",
       "openDate": "2026-12-17",
@@ -650,74 +718,6 @@
       ],
       "dataComplete": true,
       "ipoSize": "₹306.72 Cr",
-      "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
-    },
-    {
-      "name": "Supreet Chemicals IPO",
-      "company": "Supreet Chemicals",
-      "openDate": "2026-12-22",
-      "closeDate": "2026-12-24",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-28",
-      "listingDate": "",
-      "listingDateTentative": "2026-12-30",
-      "datesScrapedOn": "2026-12-24",
-      "datesStatus": "found",
-      "priceBand": "₹142",
-      "maxPrice": 142,
-      "lotSize": 105,
-      "registrar": "Link Intime",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-17T10:09:13.121343+00:00",
-      "gmpPercent": 10.6,
-      "gmpPrice": 15.0,
-      "gmpAsOf": "2026-12-24",
-      "gmpSource": "alphave",
-      "gmpHistory": [
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 4.58,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-18",
-          "gmpPercent": 5.28,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-19",
-          "gmpPercent": 7.04,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-20",
-          "gmpPercent": 7.04,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-21",
-          "gmpPercent": 10.56,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-22",
-          "gmpPercent": 4.93,
-          "gmpPrice": 7.0
-        },
-        {
-          "date": "2026-12-23",
-          "gmpPercent": 10.6,
-          "gmpPrice": 15.0
-        },
-        {
-          "date": "2026-12-24",
-          "gmpPercent": 10.6,
-          "gmpPrice": 15.0
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹400.00 Cr",
       "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
     },
     {
