@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-24",
-  "updatedAtTime": "2026-12-24T14:06:40.708304+00:00",
+  "updatedAtTime": "2026-12-24T16:53:56.819060+00:00",
   "source": "Parse.bot, Alphave, IPO Guru",
   "ipos": [
     {
@@ -303,6 +303,49 @@
       ],
       "dataComplete": true,
       "ipoSize": "₹64.83 Cr",
+      "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
+    },
+    {
+      "name": "Oswal Cables IPO",
+      "company": "Oswal Cables",
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "allotmentDate": "",
+      "allotmentDateTentative": "2026-12-31",
+      "listingDate": "",
+      "listingDateTentative": "2027-01-04",
+      "datesScrapedOn": "2026-12-24",
+      "datesStatus": "found",
+      "priceBand": "₹106",
+      "maxPrice": 106,
+      "lotSize": 141,
+      "registrar": "Link Intime",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-22T10:31:45.358653+00:00",
+      "gmpPercent": 5.66,
+      "gmpPrice": 6.0,
+      "gmpAsOf": "2026-12-24",
+      "gmpSource": "parse",
+      "gmpHistory": [
+        {
+          "date": "2026-12-22",
+          "gmpPercent": 0.0,
+          "gmpPrice": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "gmpPercent": 0.0,
+          "gmpPrice": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 5.66,
+          "gmpPrice": 6.0
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹435.00 Cr",
       "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
     },
     {
@@ -1374,49 +1417,6 @@
       ],
       "dataComplete": true,
       "ipoSize": "₹3409.29 Cr",
-      "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
-    },
-    {
-      "name": "Oswal Cables IPO",
-      "company": "Oswal Cables",
-      "openDate": "2026-12-28",
-      "closeDate": "2026-12-30",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-31",
-      "listingDate": "",
-      "listingDateTentative": "2027-01-04",
-      "datesScrapedOn": "2026-12-24",
-      "datesStatus": "found",
-      "priceBand": "₹106",
-      "maxPrice": 106,
-      "lotSize": 141,
-      "registrar": "Link Intime",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-22T10:31:45.358653+00:00",
-      "gmpPercent": 0.0,
-      "gmpPrice": 0.0,
-      "gmpAsOf": "2026-12-24",
-      "gmpSource": "parse",
-      "gmpHistory": [
-        {
-          "date": "2026-12-22",
-          "gmpPercent": 0.0,
-          "gmpPrice": 0.0
-        },
-        {
-          "date": "2026-12-23",
-          "gmpPercent": 0.0,
-          "gmpPrice": 0.0
-        },
-        {
-          "date": "2026-12-24",
-          "gmpPercent": 0.0,
-          "gmpPrice": 0.0
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹435.00 Cr",
       "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
     },
     {
