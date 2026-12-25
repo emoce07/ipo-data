@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-25",
-  "updatedAtTime": "2026-12-25T10:52:41.573036+00:00",
+  "updatedAtTime": "2026-12-25T14:03:57.758702+00:00",
   "source": "Parse.bot, Alphave, IPO Guru",
   "ipos": [
     {
@@ -374,84 +374,6 @@
       "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
     },
     {
-      "name": "Transline Technologies IPO",
-      "company": "Transline Technologies",
-      "openDate": "2026-12-28",
-      "closeDate": "2026-12-30",
-      "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-31",
-      "listingDate": "",
-      "listingDateTentative": "2027-01-04",
-      "datesScrapedOn": "2026-12-25",
-      "datesStatus": "found",
-      "priceBand": "₹265",
-      "maxPrice": 265,
-      "lotSize": 56,
-      "registrar": "Bigshare Services",
-      "registrarUrl": "",
-      "registrarTries": 1,
-      "registrarLastTry": "2026-12-21T10:55:11.877734+00:00",
-      "gmpPercent": 6.8,
-      "gmpPrice": 18.0,
-      "gmpAsOf": "2026-12-25",
-      "gmpSource": "alphave",
-      "gmpHistory": [
-        {
-          "date": "2026-12-16",
-          "gmpPercent": 0.0,
-          "gmpPrice": "7"
-        },
-        {
-          "date": "2026-12-17",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-18",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-19",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-20",
-          "gmpPercent": 0.0,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-21",
-          "gmpPercent": 6.79,
-          "gmpPrice": null
-        },
-        {
-          "date": "2026-12-22",
-          "gmpPercent": 6.79,
-          "gmpPrice": 17.99
-        },
-        {
-          "date": "2026-12-23",
-          "gmpPercent": 6.8,
-          "gmpPrice": 18.0
-        },
-        {
-          "date": "2026-12-24",
-          "gmpPercent": 6.8,
-          "gmpPrice": 18.0
-        },
-        {
-          "date": "2026-12-25",
-          "gmpPercent": 6.8,
-          "gmpPrice": 18.0
-        }
-      ],
-      "dataComplete": true,
-      "ipoSize": "₹429.07 Cr",
-      "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
-    },
-    {
       "name": "Meta Tech Ventures IPO",
       "company": "Meta Tech Ventures",
       "openDate": "2026-12-15",
@@ -713,6 +635,84 @@
       ],
       "dataComplete": true,
       "ipoSize": "₹293.02 Cr",
+      "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
+    },
+    {
+      "name": "Transline Technologies IPO",
+      "company": "Transline Technologies",
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "allotmentDate": "",
+      "allotmentDateTentative": "2026-12-31",
+      "listingDate": "",
+      "listingDateTentative": "2027-01-04",
+      "datesScrapedOn": "2026-12-25",
+      "datesStatus": "found",
+      "priceBand": "₹265",
+      "maxPrice": 265,
+      "lotSize": 56,
+      "registrar": "Bigshare Services",
+      "registrarUrl": "",
+      "registrarTries": 1,
+      "registrarLastTry": "2026-12-21T10:55:11.877734+00:00",
+      "gmpPercent": 6.8,
+      "gmpPrice": 18.0,
+      "gmpAsOf": "2026-12-25",
+      "gmpSource": "alphave",
+      "gmpHistory": [
+        {
+          "date": "2026-12-16",
+          "gmpPercent": 0.0,
+          "gmpPrice": "7"
+        },
+        {
+          "date": "2026-12-17",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-18",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-19",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-20",
+          "gmpPercent": 0.0,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-21",
+          "gmpPercent": 6.79,
+          "gmpPrice": null
+        },
+        {
+          "date": "2026-12-22",
+          "gmpPercent": 6.79,
+          "gmpPrice": 17.99
+        },
+        {
+          "date": "2026-12-23",
+          "gmpPercent": 6.8,
+          "gmpPrice": 18.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmpPercent": 6.8,
+          "gmpPrice": 18.0
+        },
+        {
+          "date": "2026-12-25",
+          "gmpPercent": 6.8,
+          "gmpPrice": 18.0
+        }
+      ],
+      "dataComplete": true,
+      "ipoSize": "₹429.07 Cr",
       "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
     },
     {
