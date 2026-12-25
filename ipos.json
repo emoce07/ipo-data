@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-25",
-  "updatedAtTime": "2026-12-25T14:03:57.758702+00:00",
+  "updatedAtTime": "2026-12-25T16:54:47.141439+00:00",
   "source": "Parse.bot, Alphave, IPO Guru",
   "ipos": [
     {
@@ -343,8 +343,8 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-22T10:31:45.358653+00:00",
-      "gmpPercent": 6.6,
-      "gmpPrice": 7.0,
+      "gmpPercent": 7.55,
+      "gmpPrice": 8.0,
       "gmpAsOf": "2026-12-25",
       "gmpSource": "parse",
       "gmpHistory": [
@@ -365,8 +365,8 @@
         },
         {
           "date": "2026-12-25",
-          "gmpPercent": 6.6,
-          "gmpPrice": 7.0
+          "gmpPercent": 7.55,
+          "gmpPrice": 8.0
         }
       ],
       "dataComplete": true,
