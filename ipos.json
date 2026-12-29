@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-29",
-  "updatedAtTime": "2026-12-29T11:22:50.622628+00:00",
+  "updatedAtTime": "2026-12-29T15:15:39.739543+00:00",
   "source": "Parse.bot, Alphave, IPO Guru",
   "ipos": [
     {
@@ -212,8 +212,8 @@
       "registrarUrl": "",
       "registrarTries": 1,
       "registrarLastTry": "2026-12-17T10:09:13.121343+00:00",
-      "gmpPercent": 5.6,
-      "gmpPrice": 8.0,
+      "gmpPercent": 7.2,
+      "gmpPrice": 10.25,
       "gmpAsOf": "2026-12-29",
       "gmpSource": "alphave",
       "gmpHistory": [
@@ -279,8 +279,8 @@
         },
         {
           "date": "2026-12-29",
-          "gmpPercent": 5.6,
-          "gmpPrice": 8.0
+          "gmpPercent": 7.2,
+          "gmpPrice": 10.25
         }
       ],
       "dataComplete": true,
@@ -454,33 +454,28 @@
       "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
     },
     {
-      "name": "Transline Technologies IPO",
-      "company": "Transline Technologies",
-      "openDate": "2026-12-28",
-      "closeDate": "2026-12-30",
+      "name": "Krishna Buildspace IPO",
+      "company": "Krishna Buildspace",
+      "openDate": "2026-12-22",
+      "closeDate": "2026-12-24",
       "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-31",
+      "allotmentDateTentative": "2026-12-28",
       "listingDate": "",
-      "listingDateTentative": "2027-01-04",
+      "listingDateTentative": "2026-12-30",
       "datesScrapedOn": "2026-12-29",
       "datesStatus": "found",
-      "priceBand": "₹265",
-      "maxPrice": 265,
-      "lotSize": 56,
-      "registrar": "Bigshare Services",
+      "priceBand": "₹136",
+      "maxPrice": 136,
+      "lotSize": 110,
+      "registrar": "Link Intime",
       "registrarUrl": "",
       "registrarTries": 1,
-      "registrarLastTry": "2026-12-21T10:55:11.877734+00:00",
-      "gmpPercent": 1.9,
-      "gmpPrice": 5.0,
+      "registrarLastTry": "2026-12-17T10:09:28.638581+00:00",
+      "gmpPercent": 2.2,
+      "gmpPrice": 3.0,
       "gmpAsOf": "2026-12-29",
       "gmpSource": "alphave",
       "gmpHistory": [
-        {
-          "date": "2026-12-16",
-          "gmpPercent": 0.0,
-          "gmpPrice": "7"
-        },
         {
           "date": "2026-12-17",
           "gmpPercent": 0.0,
@@ -488,67 +483,67 @@
         },
         {
           "date": "2026-12-18",
-          "gmpPercent": 0.0,
+          "gmpPercent": 5.15,
           "gmpPrice": null
         },
         {
           "date": "2026-12-19",
-          "gmpPercent": 0.0,
+          "gmpPercent": 5.15,
           "gmpPrice": null
         },
         {
           "date": "2026-12-20",
-          "gmpPercent": 0.0,
+          "gmpPercent": 5.15,
           "gmpPrice": null
         },
         {
           "date": "2026-12-21",
-          "gmpPercent": 6.79,
+          "gmpPercent": 5.15,
           "gmpPrice": null
         },
         {
           "date": "2026-12-22",
-          "gmpPercent": 6.79,
-          "gmpPrice": 17.99
+          "gmpPercent": 0.0,
+          "gmpPrice": 0.0
         },
         {
           "date": "2026-12-23",
-          "gmpPercent": 6.8,
-          "gmpPrice": 18.0
+          "gmpPercent": 7.4,
+          "gmpPrice": 10.0
         },
         {
           "date": "2026-12-24",
-          "gmpPercent": 6.8,
-          "gmpPrice": 18.0
+          "gmpPercent": 7.4,
+          "gmpPrice": 10.0
         },
         {
           "date": "2026-12-25",
-          "gmpPercent": 6.8,
-          "gmpPrice": 18.0
+          "gmpPercent": 7.4,
+          "gmpPrice": 10.0
         },
         {
           "date": "2026-12-26",
-          "gmpPercent": 5.5,
-          "gmpPrice": 14.5
+          "gmpPercent": 2.2,
+          "gmpPrice": 3.0
         },
         {
           "date": "2026-12-27",
-          "gmpPercent": 5.4,
-          "gmpPrice": 14.25
+          "gmpPercent": 2.2,
+          "gmpPrice": 3.0
         },
         {
           "date": "2026-12-28",
-          "gmpPercent": 1.9,
-          "gmpPrice": 5.0
+          "gmpPercent": 1.5,
+          "gmpPrice": 2.0
         },
         {
           "date": "2026-12-29",
-          "gmpPercent": 1.9,
-          "gmpPrice": 5.0
+          "gmpPercent": 2.2,
+          "gmpPrice": 3.0
         }
       ],
       "dataComplete": true,
-      "ipoSize": "₹429.07 Cr",
+      "ipoSize": "₹134.64 Cr",
       "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
     },
     {
@@ -620,28 +615,33 @@
       "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
     },
     {
-      "name": "Krishna Buildspace IPO",
-      "company": "Krishna Buildspace",
-      "openDate": "2026-12-22",
-      "closeDate": "2026-12-24",
+      "name": "Transline Technologies IPO",
+      "company": "Transline Technologies",
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
       "allotmentDate": "",
-      "allotmentDateTentative": "2026-12-28",
+      "allotmentDateTentative": "2026-12-31",
       "listingDate": "",
-      "listingDateTentative": "2026-12-30",
+      "listingDateTentative": "2027-01-04",
       "datesScrapedOn": "2026-12-29",
       "datesStatus": "found",
-      "priceBand": "₹136",
-      "maxPrice": 136,
-      "lotSize": 110,
-      "registrar": "Link Intime",
+      "priceBand": "₹265",
+      "maxPrice": 265,
+      "lotSize": 56,
+      "registrar": "Bigshare Services",
       "registrarUrl": "",
       "registrarTries": 1,
-      "registrarLastTry": "2026-12-17T10:09:28.638581+00:00",
-      "gmpPercent": 1.5,
-      "gmpPrice": 2.0,
+      "registrarLastTry": "2026-12-21T10:55:11.877734+00:00",
+      "gmpPercent": 1.0,
+      "gmpPrice": 2.75,
       "gmpAsOf": "2026-12-29",
       "gmpSource": "alphave",
       "gmpHistory": [
+        {
+          "date": "2026-12-16",
+          "gmpPercent": 0.0,
+          "gmpPrice": "7"
+        },
         {
           "date": "2026-12-17",
           "gmpPercent": 0.0,
@@ -649,67 +649,67 @@
         },
         {
           "date": "2026-12-18",
-          "gmpPercent": 5.15,
+          "gmpPercent": 0.0,
           "gmpPrice": null
         },
         {
           "date": "2026-12-19",
-          "gmpPercent": 5.15,
+          "gmpPercent": 0.0,
           "gmpPrice": null
         },
         {
           "date": "2026-12-20",
-          "gmpPercent": 5.15,
+          "gmpPercent": 0.0,
           "gmpPrice": null
         },
         {
           "date": "2026-12-21",
-          "gmpPercent": 5.15,
+          "gmpPercent": 6.79,
           "gmpPrice": null
         },
         {
           "date": "2026-12-22",
-          "gmpPercent": 0.0,
-          "gmpPrice": 0.0
+          "gmpPercent": 6.79,
+          "gmpPrice": 17.99
         },
         {
           "date": "2026-12-23",
-          "gmpPercent": 7.4,
-          "gmpPrice": 10.0
+          "gmpPercent": 6.8,
+          "gmpPrice": 18.0
         },
         {
           "date": "2026-12-24",
-          "gmpPercent": 7.4,
-          "gmpPrice": 10.0
+          "gmpPercent": 6.8,
+          "gmpPrice": 18.0
         },
         {
           "date": "2026-12-25",
-          "gmpPercent": 7.4,
-          "gmpPrice": 10.0
+          "gmpPercent": 6.8,
+          "gmpPrice": 18.0
         },
         {
           "date": "2026-12-26",
-          "gmpPercent": 2.2,
-          "gmpPrice": 3.0
+          "gmpPercent": 5.5,
+          "gmpPrice": 14.5
         },
         {
           "date": "2026-12-27",
-          "gmpPercent": 2.2,
-          "gmpPrice": 3.0
+          "gmpPercent": 5.4,
+          "gmpPrice": 14.25
         },
         {
           "date": "2026-12-28",
-          "gmpPercent": 1.5,
-          "gmpPrice": 2.0
+          "gmpPercent": 1.9,
+          "gmpPrice": 5.0
         },
         {
           "date": "2026-12-29",
-          "gmpPercent": 1.5,
-          "gmpPrice": 2.0
+          "gmpPercent": 1.0,
+          "gmpPrice": 2.75
         }
       ],
       "dataComplete": true,
-      "ipoSize": "₹134.64 Cr",
+      "ipoSize": "₹429.07 Cr",
       "notes": "IPO details via Parse API. GMP via Alphave, with Parse as backup."
     },
     {
